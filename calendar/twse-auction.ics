@@ -61979,6 +61979,91 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:6dfcbe81a4a598fbe37826278d03ae4badef1b83@twse-auction-calendar
+DTSTAMP:20071001T124521Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:[TWSE競拍] 大大寬頻(7901) 投標開始
+DESCRIPTION:事件：投標開始\n證券名稱：大大寬頻\n證券代
+ 號：7901\n發行市場：集中交易市場\n發行性質：初上市\n
+ 競拍方式：美國標\n競拍數量(張)：4\,320\n最低投標價格(
+ 元)：48.6\n最低每標單投標數量(張)：1\n最高投(得)標數量(
+ 張)：570\n主辦券商：國泰\n投標開始日：2026/12/03\n投標結
+ 束日：2026/12/07\n開標日期：2026/12/09\n撥券日期：2026/12/18\n
+ 資料來源：https://www.twse.com.tw/zh/announcement/auction.html
+URL:https://www.twse.com.tw/zh/announcement/auction.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:87637788c5721eeddd1291b6f6f7d8fd4ec7d579@twse-auction-calendar
+DTSTAMP:20171105T010417Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:[TWSE競拍] 宏偉(4565) 投標開始
+DESCRIPTION:事件：投標開始\n證券名稱：宏偉\n證券代號：45
+ 65\n發行市場：櫃檯買賣\n發行性質：初上櫃\n競拍方式：
+ 美國標\n競拍數量(張)：5\,617\n最低投標價格(元)：60\n最低
+ 每標單投標數量(張)：1\n最高投(得)標數量(張)：706\n主辦
+ 券商：中國信託\n投標開始日：2026/12/03\n投標結束日：2026
+ /12/07\n開標日期：2026/12/09\n撥券日期：2026/12/18\n資料來源
+ ：https://www.twse.com.tw/zh/announcement/auction.html
+URL:https://www.twse.com.tw/zh/announcement/auction.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:34895a6420095197d97f1ee240f82679786da621@twse-auction-calendar
+DTSTAMP:20160726T100947Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:[TWSE競拍] 登豐(7872) 投標開始
+DESCRIPTION:事件：投標開始\n證券名稱：登豐\n證券代號：78
+ 72\n發行市場：櫃檯買賣\n發行性質：初上櫃\n競拍方式：
+ 美國標\n競拍數量(張)：2\,028\n最低投標價格(元)：16\n最低
+ 每標單投標數量(張)：1\n最高投(得)標數量(張)：263\n主辦
+ 券商：兆豐\n投標開始日：2026/12/03\n投標結束日：2026/12/07
+ \n開標日期：2026/12/09\n撥券日期：2026/12/18\n資料來源：http
+ s://www.twse.com.tw/zh/announcement/auction.html
+URL:https://www.twse.com.tw/zh/announcement/auction.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1b23dfcd4084a52aed00a3329071698c7b55c4d9@twse-auction-calendar
+DTSTAMP:20231103T234225Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:[TWSE競拍] 英柏得(7843) 投標開始
+DESCRIPTION:事件：投標開始\n證券名稱：英柏得\n證券代號
+ ：7843\n發行市場：集中交易市場\n發行性質：初上市\n競
+ 拍方式：美國標\n競拍數量(張)：2\,254\n最低投標價格(元)
+ ：36\n最低每標單投標數量(張)：1\n最高投(得)標數量(張)
+ ：281\n主辦券商：宏遠\n投標開始日：2026/12/03\n投標結束
+ 日：2026/12/07\n開標日期：2026/12/09\n撥券日期：2026/12/18\n資
+ 料來源：https://www.twse.com.tw/zh/announcement/auction.html
+URL:https://www.twse.com.tw/zh/announcement/auction.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:21231c377fd3f40c1ab81f338375564a903d81b8@twse-auction-calendar
+DTSTAMP:20451108T105434Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:[TWSE競拍] 華芸科技(7801) 投標開始
+DESCRIPTION:事件：投標開始\n證券名稱：華芸科技\n證券代
+ 號：7801\n發行市場：櫃檯買賣\n發行性質：初上櫃\n競拍
+ 方式：美國標\n競拍數量(張)：1\,700\n最低投標價格(元)：4
+ 0\n最低每標單投標數量(張)：1\n最高投(得)標數量(張)：222
+ \n主辦券商：群益\n投標開始日：2026/12/03\n投標結束日：20
+ 26/12/07\n開標日期：2026/12/09\n撥券日期：2026/12/18\n資料來
+ 源：https://www.twse.com.tw/zh/announcement/auction.html
+URL:https://www.twse.com.tw/zh/announcement/auction.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:ef4f034d2987dc1ef94d97854f30b48866503177@twse-auction-calendar
 DTSTAMP:20460527T053036Z
 DTSTART;VALUE=DATE:20261203
@@ -61994,6 +62079,23 @@ DESCRIPTION:事件：拆解日\n證券名稱：華邦電五\n證券代號
  始日：2026/11/11\n投標結束日：2026/11/13\n開標日期：2026/11/1
  7\n撥券日期：2026/11/26\n資料來源：https://www.twse.com.tw/zh/ann
  ouncement/auction.html
+URL:https://www.twse.com.tw/zh/announcement/auction.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fa7a2ecf209a7c3c278dcd10054f80dba524f8ea@twse-auction-calendar
+DTSTAMP:20000913T152454Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:[TWSE競拍] 貝爾威勒(7861) 投標開始
+DESCRIPTION:事件：投標開始\n證券名稱：貝爾威勒\n證券代
+ 號：7861\n發行市場：集中交易市場\n發行性質：初上市\n
+ 競拍方式：美國標\n競拍數量(張)：5\,856\n最低投標價格(
+ 元)：409.23\n最低每標單投標數量(張)：1\n最高投(得)標數
+ 量(張)：742\n主辦券商：元大\n投標開始日：2026/12/03\n投標
+ 結束日：2026/12/07\n開標日期：2026/12/09\n撥券日期：2026/12/1
+ 8\n資料來源：https://www.twse.com.tw/zh/announcement/auction.html
 URL:https://www.twse.com.tw/zh/announcement/auction.html
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -62035,6 +62137,108 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:d0719f60b64d8cd20f68312b77988bd7dd07ed09@twse-auction-calendar
+DTSTAMP:20370105T155851Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:[TWSE競拍] 大大寬頻(7901) 投標截止
+DESCRIPTION:事件：投標截止\n證券名稱：大大寬頻\n證券代
+ 號：7901\n發行市場：集中交易市場\n發行性質：初上市\n
+ 競拍方式：美國標\n競拍數量(張)：4\,320\n最低投標價格(
+ 元)：48.6\n最低每標單投標數量(張)：1\n最高投(得)標數量(
+ 張)：570\n主辦券商：國泰\n投標開始日：2026/12/03\n投標結
+ 束日：2026/12/07\n開標日期：2026/12/09\n撥券日期：2026/12/18\n
+ 資料來源：https://www.twse.com.tw/zh/announcement/auction.html
+URL:https://www.twse.com.tw/zh/announcement/auction.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e1dd6da88117701bb8047941f59af918cf9119e1@twse-auction-calendar
+DTSTAMP:20050704T221204Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:[TWSE競拍] 宏偉(4565) 投標截止
+DESCRIPTION:事件：投標截止\n證券名稱：宏偉\n證券代號：45
+ 65\n發行市場：櫃檯買賣\n發行性質：初上櫃\n競拍方式：
+ 美國標\n競拍數量(張)：5\,617\n最低投標價格(元)：60\n最低
+ 每標單投標數量(張)：1\n最高投(得)標數量(張)：706\n主辦
+ 券商：中國信託\n投標開始日：2026/12/03\n投標結束日：2026
+ /12/07\n開標日期：2026/12/09\n撥券日期：2026/12/18\n資料來源
+ ：https://www.twse.com.tw/zh/announcement/auction.html
+URL:https://www.twse.com.tw/zh/announcement/auction.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:720d1e118557415d4a891e461b178f3dffd9aa90@twse-auction-calendar
+DTSTAMP:20010610T102415Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:[TWSE競拍] 登豐(7872) 投標截止
+DESCRIPTION:事件：投標截止\n證券名稱：登豐\n證券代號：78
+ 72\n發行市場：櫃檯買賣\n發行性質：初上櫃\n競拍方式：
+ 美國標\n競拍數量(張)：2\,028\n最低投標價格(元)：16\n最低
+ 每標單投標數量(張)：1\n最高投(得)標數量(張)：263\n主辦
+ 券商：兆豐\n投標開始日：2026/12/03\n投標結束日：2026/12/07
+ \n開標日期：2026/12/09\n撥券日期：2026/12/18\n資料來源：http
+ s://www.twse.com.tw/zh/announcement/auction.html
+URL:https://www.twse.com.tw/zh/announcement/auction.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5f751555e262ec8acbd99629a2bf4c620533b695@twse-auction-calendar
+DTSTAMP:20060329T223252Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:[TWSE競拍] 英柏得(7843) 投標截止
+DESCRIPTION:事件：投標截止\n證券名稱：英柏得\n證券代號
+ ：7843\n發行市場：集中交易市場\n發行性質：初上市\n競
+ 拍方式：美國標\n競拍數量(張)：2\,254\n最低投標價格(元)
+ ：36\n最低每標單投標數量(張)：1\n最高投(得)標數量(張)
+ ：281\n主辦券商：宏遠\n投標開始日：2026/12/03\n投標結束
+ 日：2026/12/07\n開標日期：2026/12/09\n撥券日期：2026/12/18\n資
+ 料來源：https://www.twse.com.tw/zh/announcement/auction.html
+URL:https://www.twse.com.tw/zh/announcement/auction.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4e1fa7f3f6508bbdea7fd2effa6c5ac443416304@twse-auction-calendar
+DTSTAMP:20401222T061320Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:[TWSE競拍] 華芸科技(7801) 投標截止
+DESCRIPTION:事件：投標截止\n證券名稱：華芸科技\n證券代
+ 號：7801\n發行市場：櫃檯買賣\n發行性質：初上櫃\n競拍
+ 方式：美國標\n競拍數量(張)：1\,700\n最低投標價格(元)：4
+ 0\n最低每標單投標數量(張)：1\n最高投(得)標數量(張)：222
+ \n主辦券商：群益\n投標開始日：2026/12/03\n投標結束日：20
+ 26/12/07\n開標日期：2026/12/09\n撥券日期：2026/12/18\n資料來
+ 源：https://www.twse.com.tw/zh/announcement/auction.html
+URL:https://www.twse.com.tw/zh/announcement/auction.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f407b26c14c5b3fc72d06101a9ec23644b8a274c@twse-auction-calendar
+DTSTAMP:20051029T185145Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:[TWSE競拍] 貝爾威勒(7861) 投標截止
+DESCRIPTION:事件：投標截止\n證券名稱：貝爾威勒\n證券代
+ 號：7861\n發行市場：集中交易市場\n發行性質：初上市\n
+ 競拍方式：美國標\n競拍數量(張)：5\,856\n最低投標價格(
+ 元)：409.23\n最低每標單投標數量(張)：1\n最高投(得)標數
+ 量(張)：742\n主辦券商：元大\n投標開始日：2026/12/03\n投標
+ 結束日：2026/12/07\n開標日期：2026/12/09\n撥券日期：2026/12/1
+ 8\n資料來源：https://www.twse.com.tw/zh/announcement/auction.html
+URL:https://www.twse.com.tw/zh/announcement/auction.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:a335418012c5832f6ff1387c3687bc1a76e54ed6@twse-auction-calendar
 DTSTAMP:20491001T020042Z
 DTSTART;VALUE=DATE:20261208
@@ -62046,6 +62250,40 @@ DESCRIPTION:事件：開標\n證券名稱：耐特\n證券代號：8058\n
  低每標單投標數量(張)：1\n最高投(得)標數量(張)：612\n主
  辦券商：兆豐\n投標開始日：2026/12/02\n投標結束日：2026/12
  /04\n開標日期：2026/12/08\n撥券日期：2026/12/17\n資料來源：h
+ ttps://www.twse.com.tw/zh/announcement/auction.html
+URL:https://www.twse.com.tw/zh/announcement/auction.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:96abe95bd72fa8d9a7c81f407bf0c4f3fff32483@twse-auction-calendar
+DTSTAMP:20330908T111757Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:[TWSE競拍] 大大寬頻(7901) 開標
+DESCRIPTION:事件：開標\n證券名稱：大大寬頻\n證券代號：79
+ 01\n發行市場：集中交易市場\n發行性質：初上市\n競拍方
+ 式：美國標\n競拍數量(張)：4\,320\n最低投標價格(元)：48.6
+ \n最低每標單投標數量(張)：1\n最高投(得)標數量(張)：570\
+ n主辦券商：國泰\n投標開始日：2026/12/03\n投標結束日：202
+ 6/12/07\n開標日期：2026/12/09\n撥券日期：2026/12/18\n資料來源
+ ：https://www.twse.com.tw/zh/announcement/auction.html
+URL:https://www.twse.com.tw/zh/announcement/auction.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5bb25ea1071a54ab2e70440e1c10e810792ebbaf@twse-auction-calendar
+DTSTAMP:20110504T030235Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:[TWSE競拍] 宏偉(4565) 開標
+DESCRIPTION:事件：開標\n證券名稱：宏偉\n證券代號：4565\n
+ 發行市場：櫃檯買賣\n發行性質：初上櫃\n競拍方式：美
+ 國標\n競拍數量(張)：5\,617\n最低投標價格(元)：60\n最低每
+ 標單投標數量(張)：1\n最高投(得)標數量(張)：706\n主辦券
+ 商：中國信託\n投標開始日：2026/12/03\n投標結束日：2026/12
+ /07\n開標日期：2026/12/09\n撥券日期：2026/12/18\n資料來源：h
  ttps://www.twse.com.tw/zh/announcement/auction.html
 URL:https://www.twse.com.tw/zh/announcement/auction.html
 STATUS:CONFIRMED
@@ -62067,6 +62305,74 @@ DESCRIPTION:事件：拆解日\n證券名稱：永擎一\n證券代號：77
  026/11/17\n投標結束日：2026/11/19\n開標日期：2026/11/23\n撥券
  日期：2026/12/02\n資料來源：https://www.twse.com.tw/zh/announcement
  /auction.html
+URL:https://www.twse.com.tw/zh/announcement/auction.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:196a16911b7d2f645733c748b695175163453658@twse-auction-calendar
+DTSTAMP:20470617T205427Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:[TWSE競拍] 登豐(7872) 開標
+DESCRIPTION:事件：開標\n證券名稱：登豐\n證券代號：7872\n
+ 發行市場：櫃檯買賣\n發行性質：初上櫃\n競拍方式：美
+ 國標\n競拍數量(張)：2\,028\n最低投標價格(元)：16\n最低每
+ 標單投標數量(張)：1\n最高投(得)標數量(張)：263\n主辦券
+ 商：兆豐\n投標開始日：2026/12/03\n投標結束日：2026/12/07\n
+ 開標日期：2026/12/09\n撥券日期：2026/12/18\n資料來源：https:
+ //www.twse.com.tw/zh/announcement/auction.html
+URL:https://www.twse.com.tw/zh/announcement/auction.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:be2a22d78f4fcb55001d9d04729e1dc5bfe0f310@twse-auction-calendar
+DTSTAMP:20330703T032516Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:[TWSE競拍] 英柏得(7843) 開標
+DESCRIPTION:事件：開標\n證券名稱：英柏得\n證券代號：7843\
+ n發行市場：集中交易市場\n發行性質：初上市\n競拍方式
+ ：美國標\n競拍數量(張)：2\,254\n最低投標價格(元)：36\n最
+ 低每標單投標數量(張)：1\n最高投(得)標數量(張)：281\n主
+ 辦券商：宏遠\n投標開始日：2026/12/03\n投標結束日：2026/12
+ /07\n開標日期：2026/12/09\n撥券日期：2026/12/18\n資料來源：h
+ ttps://www.twse.com.tw/zh/announcement/auction.html
+URL:https://www.twse.com.tw/zh/announcement/auction.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ab71974b1e0b18fcd32c671c16e0d545a23104b1@twse-auction-calendar
+DTSTAMP:20420411T105403Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:[TWSE競拍] 華芸科技(7801) 開標
+DESCRIPTION:事件：開標\n證券名稱：華芸科技\n證券代號：78
+ 01\n發行市場：櫃檯買賣\n發行性質：初上櫃\n競拍方式：
+ 美國標\n競拍數量(張)：1\,700\n最低投標價格(元)：40\n最低
+ 每標單投標數量(張)：1\n最高投(得)標數量(張)：222\n主辦
+ 券商：群益\n投標開始日：2026/12/03\n投標結束日：2026/12/07
+ \n開標日期：2026/12/09\n撥券日期：2026/12/18\n資料來源：http
+ s://www.twse.com.tw/zh/announcement/auction.html
+URL:https://www.twse.com.tw/zh/announcement/auction.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3e3495e0935437f35c375ac7bbe61cfa53dc3653@twse-auction-calendar
+DTSTAMP:20190518T124652Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:[TWSE競拍] 貝爾威勒(7861) 開標
+DESCRIPTION:事件：開標\n證券名稱：貝爾威勒\n證券代號：78
+ 61\n發行市場：集中交易市場\n發行性質：初上市\n競拍方
+ 式：美國標\n競拍數量(張)：5\,856\n最低投標價格(元)：409.
+ 23\n最低每標單投標數量(張)：1\n最高投(得)標數量(張)：74
+ 2\n主辦券商：元大\n投標開始日：2026/12/03\n投標結束日：2
+ 026/12/07\n開標日期：2026/12/09\n撥券日期：2026/12/18\n資料來
+ 源：https://www.twse.com.tw/zh/announcement/auction.html
 URL:https://www.twse.com.tw/zh/announcement/auction.html
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -62104,6 +62410,108 @@ DESCRIPTION:事件：撥券/掛牌\n證券名稱：耐特\n證券代號：8
  主辦券商：兆豐\n投標開始日：2026/12/02\n投標結束日：2026
  /12/04\n開標日期：2026/12/08\n撥券日期：2026/12/17\n資料來源
  ：https://www.twse.com.tw/zh/announcement/auction.html
+URL:https://www.twse.com.tw/zh/announcement/auction.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2bacc2820d4032015931ec9e8e347d0f00fe8e60@twse-auction-calendar
+DTSTAMP:20480418T025748Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:[TWSE競拍] 大大寬頻(7901) 撥券/掛牌
+DESCRIPTION:事件：撥券/掛牌\n證券名稱：大大寬頻\n證券代
+ 號：7901\n發行市場：集中交易市場\n發行性質：初上市\n
+ 競拍方式：美國標\n競拍數量(張)：4\,320\n最低投標價格(
+ 元)：48.6\n最低每標單投標數量(張)：1\n最高投(得)標數量(
+ 張)：570\n主辦券商：國泰\n投標開始日：2026/12/03\n投標結
+ 束日：2026/12/07\n開標日期：2026/12/09\n撥券日期：2026/12/18\n
+ 資料來源：https://www.twse.com.tw/zh/announcement/auction.html
+URL:https://www.twse.com.tw/zh/announcement/auction.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9d369be0c901291ae8b24afb76ad2fdd76e8d031@twse-auction-calendar
+DTSTAMP:20070106T232349Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:[TWSE競拍] 宏偉(4565) 撥券/掛牌
+DESCRIPTION:事件：撥券/掛牌\n證券名稱：宏偉\n證券代號：4
+ 565\n發行市場：櫃檯買賣\n發行性質：初上櫃\n競拍方式：
+ 美國標\n競拍數量(張)：5\,617\n最低投標價格(元)：60\n最低
+ 每標單投標數量(張)：1\n最高投(得)標數量(張)：706\n主辦
+ 券商：中國信託\n投標開始日：2026/12/03\n投標結束日：2026
+ /12/07\n開標日期：2026/12/09\n撥券日期：2026/12/18\n資料來源
+ ：https://www.twse.com.tw/zh/announcement/auction.html
+URL:https://www.twse.com.tw/zh/announcement/auction.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bdde09d1a06bfbab03501100ce46afbcf64e2acb@twse-auction-calendar
+DTSTAMP:20240227T143313Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:[TWSE競拍] 登豐(7872) 撥券/掛牌
+DESCRIPTION:事件：撥券/掛牌\n證券名稱：登豐\n證券代號：7
+ 872\n發行市場：櫃檯買賣\n發行性質：初上櫃\n競拍方式：
+ 美國標\n競拍數量(張)：2\,028\n最低投標價格(元)：16\n最低
+ 每標單投標數量(張)：1\n最高投(得)標數量(張)：263\n主辦
+ 券商：兆豐\n投標開始日：2026/12/03\n投標結束日：2026/12/07
+ \n開標日期：2026/12/09\n撥券日期：2026/12/18\n資料來源：http
+ s://www.twse.com.tw/zh/announcement/auction.html
+URL:https://www.twse.com.tw/zh/announcement/auction.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1788083b67068430e4bf22c3ca21f50f0b32adcc@twse-auction-calendar
+DTSTAMP:20040114T025505Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:[TWSE競拍] 英柏得(7843) 撥券/掛牌
+DESCRIPTION:事件：撥券/掛牌\n證券名稱：英柏得\n證券代號
+ ：7843\n發行市場：集中交易市場\n發行性質：初上市\n競
+ 拍方式：美國標\n競拍數量(張)：2\,254\n最低投標價格(元)
+ ：36\n最低每標單投標數量(張)：1\n最高投(得)標數量(張)
+ ：281\n主辦券商：宏遠\n投標開始日：2026/12/03\n投標結束
+ 日：2026/12/07\n開標日期：2026/12/09\n撥券日期：2026/12/18\n資
+ 料來源：https://www.twse.com.tw/zh/announcement/auction.html
+URL:https://www.twse.com.tw/zh/announcement/auction.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:45bbdee7d6bed91fe3b631e2c9dac295f8c87fc3@twse-auction-calendar
+DTSTAMP:20140820T150530Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:[TWSE競拍] 華芸科技(7801) 撥券/掛牌
+DESCRIPTION:事件：撥券/掛牌\n證券名稱：華芸科技\n證券代
+ 號：7801\n發行市場：櫃檯買賣\n發行性質：初上櫃\n競拍
+ 方式：美國標\n競拍數量(張)：1\,700\n最低投標價格(元)：4
+ 0\n最低每標單投標數量(張)：1\n最高投(得)標數量(張)：222
+ \n主辦券商：群益\n投標開始日：2026/12/03\n投標結束日：20
+ 26/12/07\n開標日期：2026/12/09\n撥券日期：2026/12/18\n資料來
+ 源：https://www.twse.com.tw/zh/announcement/auction.html
+URL:https://www.twse.com.tw/zh/announcement/auction.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:324f8a5daa5c7fd3df074a5488f14e23b7124dad@twse-auction-calendar
+DTSTAMP:20460412T131055Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:[TWSE競拍] 貝爾威勒(7861) 撥券/掛牌
+DESCRIPTION:事件：撥券/掛牌\n證券名稱：貝爾威勒\n證券代
+ 號：7861\n發行市場：集中交易市場\n發行性質：初上市\n
+ 競拍方式：美國標\n競拍數量(張)：5\,856\n最低投標價格(
+ 元)：409.23\n最低每標單投標數量(張)：1\n最高投(得)標數
+ 量(張)：742\n主辦券商：元大\n投標開始日：2026/12/03\n投標
+ 結束日：2026/12/07\n開標日期：2026/12/09\n撥券日期：2026/12/1
+ 8\n資料來源：https://www.twse.com.tw/zh/announcement/auction.html
 URL:https://www.twse.com.tw/zh/announcement/auction.html
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
