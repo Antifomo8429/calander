@@ -62188,6 +62188,24 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:f5a8d9534026b63b5c5fb69395656e0e850a9dc8@twse-auction-calendar
+DTSTAMP:20481117T065045Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+SUMMARY:[TWSE競拍] 禾碩康-KY(7874) 投標開始
+DESCRIPTION:事件：投標開始\n證券名稱：禾碩康-KY\n證券代
+ 號：7874\n發行市場：集中交易市場\n發行性質：第一上市
+ 初上市\n競拍方式：美國標\n競拍數量(張)：2\,475\n最低投
+ 標價格(元)：89.84\n最低每標單投標數量(張)：1\n最高投(得
+ )標數量(張)：320\n主辦券商：凱基\n投標開始日：2026/12/07\
+ n投標結束日：2026/12/09\n開標日期：2026/12/11\n撥券日期：20
+ 26/12/22\n資料來源：https://www.twse.com.tw/zh/announcement/auction.ht
+ ml
+URL:https://www.twse.com.tw/zh/announcement/auction.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:5f751555e262ec8acbd99629a2bf4c620533b695@twse-auction-calendar
 DTSTAMP:20060329T223252Z
 DTSTART;VALUE=DATE:20261207
@@ -62327,6 +62345,24 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:72653e7b8d084306ddd4e7782468a6569a95bc5c@twse-auction-calendar
+DTSTAMP:20241204T044355Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:[TWSE競拍] 禾碩康-KY(7874) 投標截止
+DESCRIPTION:事件：投標截止\n證券名稱：禾碩康-KY\n證券代
+ 號：7874\n發行市場：集中交易市場\n發行性質：第一上市
+ 初上市\n競拍方式：美國標\n競拍數量(張)：2\,475\n最低投
+ 標價格(元)：89.84\n最低每標單投標數量(張)：1\n最高投(得
+ )標數量(張)：320\n主辦券商：凱基\n投標開始日：2026/12/07\
+ n投標結束日：2026/12/09\n開標日期：2026/12/11\n撥券日期：20
+ 26/12/22\n資料來源：https://www.twse.com.tw/zh/announcement/auction.ht
+ ml
+URL:https://www.twse.com.tw/zh/announcement/auction.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:be2a22d78f4fcb55001d9d04729e1dc5bfe0f310@twse-auction-calendar
 DTSTAMP:20330703T032516Z
 DTSTART;VALUE=DATE:20261209
@@ -62393,6 +62429,23 @@ DESCRIPTION:事件：拆解日\n證券名稱：全球傳動三\n證券代
  始日：2026/11/19\n投標結束日：2026/11/23\n開標日期：2026/11/2
  5\n撥券日期：2026/12/04\n資料來源：https://www.twse.com.tw/zh/ann
  ouncement/auction.html
+URL:https://www.twse.com.tw/zh/announcement/auction.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:26619842187bc5c2f4351939b47a7571e28fa496@twse-auction-calendar
+DTSTAMP:20070422T230821Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:[TWSE競拍] 禾碩康-KY(7874) 開標
+DESCRIPTION:事件：開標\n證券名稱：禾碩康-KY\n證券代號：78
+ 74\n發行市場：集中交易市場\n發行性質：第一上市初上市
+ \n競拍方式：美國標\n競拍數量(張)：2\,475\n最低投標價格(
+ 元)：89.84\n最低每標單投標數量(張)：1\n最高投(得)標數量
+ (張)：320\n主辦券商：凱基\n投標開始日：2026/12/07\n投標結
+ 束日：2026/12/09\n開標日期：2026/12/11\n撥券日期：2026/12/22\n
+ 資料來源：https://www.twse.com.tw/zh/announcement/auction.html
 URL:https://www.twse.com.tw/zh/announcement/auction.html
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -62512,6 +62565,24 @@ DESCRIPTION:事件：撥券/掛牌\n證券名稱：貝爾威勒\n證券代
  量(張)：742\n主辦券商：元大\n投標開始日：2026/12/03\n投標
  結束日：2026/12/07\n開標日期：2026/12/09\n撥券日期：2026/12/1
  8\n資料來源：https://www.twse.com.tw/zh/announcement/auction.html
+URL:https://www.twse.com.tw/zh/announcement/auction.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aa77d1e4aa4c8f578413cb48e8030dbdb5719d8a@twse-auction-calendar
+DTSTAMP:20281004T021819Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:[TWSE競拍] 禾碩康-KY(7874) 撥券/掛牌
+DESCRIPTION:事件：撥券/掛牌\n證券名稱：禾碩康-KY\n證券代
+ 號：7874\n發行市場：集中交易市場\n發行性質：第一上市
+ 初上市\n競拍方式：美國標\n競拍數量(張)：2\,475\n最低投
+ 標價格(元)：89.84\n最低每標單投標數量(張)：1\n最高投(得
+ )標數量(張)：320\n主辦券商：凱基\n投標開始日：2026/12/07\
+ n投標結束日：2026/12/09\n開標日期：2026/12/11\n撥券日期：20
+ 26/12/22\n資料來源：https://www.twse.com.tw/zh/announcement/auction.ht
+ ml
 URL:https://www.twse.com.tw/zh/announcement/auction.html
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
