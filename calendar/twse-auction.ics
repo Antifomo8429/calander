@@ -55415,18 +55415,18 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:169e223309e1b7b5a747d7cce8c6a448677917b0@twse-auction-calendar
-DTSTAMP:20140708T025348Z
+DTSTAMP:20290122T163229Z
 DTSTART;VALUE=DATE:20260522
 DTEND;VALUE=DATE:20260523
 SUMMARY:[TWSE競拍] 長興二(17172) 投標開始｜轉換價 76
 DESCRIPTION:事件：投標開始\n證券名稱：長興二\n證券代號
  ：17172\n發行市場：櫃檯買賣\n發行性質：無擔保轉換公司
- 債\n轉換價(元)：76（來源：競拍公告）\n拆解日：2026/06/15
- \n競拍方式：美國標\n競拍數量(張)：17\,000\n最低投標價格
- (元)：100\n最低每標單投標數量(張)：1\n最高投(得)標數量(
- 張)：1\,700\n主辦券商：台新\n投標開始日：2026/05/22\n投標
- 結束日：2026/05/26\n開標日期：2026/05/28\n撥券日期：2026/06/0
- 8\n資料來源：https://www.twse.com.tw/zh/announcement/auction.html
+ 債\n轉換價(元)：76（來源：競拍公告）\n競拍方式：美國
+ 標\n競拍數量(張)：17\,000\n最低投標價格(元)：100\n最低每
+ 標單投標數量(張)：1\n最高投(得)標數量(張)：1\,700\n主辦
+ 券商：台新\n投標開始日：2026/05/22\n投標結束日：2026/05/26
+ \n開標日期：2026/05/28\n撥券日期：2026/06/08\n資料來源：http
+ s://www.twse.com.tw/zh/announcement/auction.html
 URL:https://www.twse.com.tw/zh/announcement/auction.html
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -55522,18 +55522,18 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:52f534605f679486494515a93224c74612a2c25b@twse-auction-calendar
-DTSTAMP:20050130T204033Z
+DTSTAMP:20140312T020534Z
 DTSTART;VALUE=DATE:20260526
 DTEND;VALUE=DATE:20260527
 SUMMARY:[TWSE競拍] 長興二(17172) 投標截止｜轉換價 76
 DESCRIPTION:事件：投標截止\n證券名稱：長興二\n證券代號
  ：17172\n發行市場：櫃檯買賣\n發行性質：無擔保轉換公司
- 債\n轉換價(元)：76（來源：競拍公告）\n拆解日：2026/06/15
- \n競拍方式：美國標\n競拍數量(張)：17\,000\n最低投標價格
- (元)：100\n最低每標單投標數量(張)：1\n最高投(得)標數量(
- 張)：1\,700\n主辦券商：台新\n投標開始日：2026/05/22\n投標
- 結束日：2026/05/26\n開標日期：2026/05/28\n撥券日期：2026/06/0
- 8\n資料來源：https://www.twse.com.tw/zh/announcement/auction.html
+ 債\n轉換價(元)：76（來源：競拍公告）\n競拍方式：美國
+ 標\n競拍數量(張)：17\,000\n最低投標價格(元)：100\n最低每
+ 標單投標數量(張)：1\n最高投(得)標數量(張)：1\,700\n主辦
+ 券商：台新\n投標開始日：2026/05/22\n投標結束日：2026/05/26
+ \n開標日期：2026/05/28\n撥券日期：2026/06/08\n資料來源：http
+ s://www.twse.com.tw/zh/announcement/auction.html
 URL:https://www.twse.com.tw/zh/announcement/auction.html
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -55629,18 +55629,18 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e4f191fe761e9d1209d149e0c15cf95eb97ead3b@twse-auction-calendar
-DTSTAMP:20200204T125708Z
+DTSTAMP:20450206T041416Z
 DTSTART;VALUE=DATE:20260528
 DTEND;VALUE=DATE:20260529
 SUMMARY:[TWSE競拍] 長興二(17172) 開標｜轉換價 76
 DESCRIPTION:事件：開標\n證券名稱：長興二\n證券代號：17172
  \n發行市場：櫃檯買賣\n發行性質：無擔保轉換公司債\n轉
- 換價(元)：76（來源：競拍公告）\n拆解日：2026/06/15\n競拍
- 方式：美國標\n競拍數量(張)：17\,000\n最低投標價格(元)：
- 100\n最低每標單投標數量(張)：1\n最高投(得)標數量(張)：1
- \,700\n主辦券商：台新\n投標開始日：2026/05/22\n投標結束日
- ：2026/05/26\n開標日期：2026/05/28\n撥券日期：2026/06/08\n資料
- 來源：https://www.twse.com.tw/zh/announcement/auction.html
+ 換價(元)：76（來源：競拍公告）\n競拍方式：美國標\n競
+ 拍數量(張)：17\,000\n最低投標價格(元)：100\n最低每標單投
+ 標數量(張)：1\n最高投(得)標數量(張)：1\,700\n主辦券商：
+ 台新\n投標開始日：2026/05/22\n投標結束日：2026/05/26\n開標
+ 日期：2026/05/28\n撥券日期：2026/06/08\n資料來源：https://www.
+ twse.com.tw/zh/announcement/auction.html
 URL:https://www.twse.com.tw/zh/announcement/auction.html
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -55856,18 +55856,18 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:d1a23b64ca5b03e7c92d54b9a3f7f8412e5a7f5b@twse-auction-calendar
-DTSTAMP:20091106T002032Z
+DTSTAMP:20150902T200113Z
 DTSTART;VALUE=DATE:20260608
 DTEND;VALUE=DATE:20260609
 SUMMARY:[TWSE競拍] 長興二(17172) 撥券/掛牌｜轉換價 76
 DESCRIPTION:事件：撥券/掛牌\n證券名稱：長興二\n證券代號
  ：17172\n發行市場：櫃檯買賣\n發行性質：無擔保轉換公司
- 債\n轉換價(元)：76（來源：競拍公告）\n拆解日：2026/06/15
- \n競拍方式：美國標\n競拍數量(張)：17\,000\n最低投標價格
- (元)：100\n最低每標單投標數量(張)：1\n最高投(得)標數量(
- 張)：1\,700\n主辦券商：台新\n投標開始日：2026/05/22\n投標
- 結束日：2026/05/26\n開標日期：2026/05/28\n撥券日期：2026/06/0
- 8\n資料來源：https://www.twse.com.tw/zh/announcement/auction.html
+ 債\n轉換價(元)：76（來源：競拍公告）\n競拍方式：美國
+ 標\n競拍數量(張)：17\,000\n最低投標價格(元)：100\n最低每
+ 標單投標數量(張)：1\n最高投(得)標數量(張)：1\,700\n主辦
+ 券商：台新\n投標開始日：2026/05/22\n投標結束日：2026/05/26
+ \n開標日期：2026/05/28\n撥券日期：2026/06/08\n資料來源：http
+ s://www.twse.com.tw/zh/announcement/auction.html
 URL:https://www.twse.com.tw/zh/announcement/auction.html
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -56063,26 +56063,6 @@ DESCRIPTION:事件：撥券/掛牌\n證券名稱：達人網\n證券代號
  \n主辦券商：福邦\n投標開始日：2026/05/29\n投標結束日：20
  26/06/02\n開標日期：2026/06/04\n撥券日期：2026/06/15\n資料來
  源：https://www.twse.com.tw/zh/announcement/auction.html
-URL:https://www.twse.com.tw/zh/announcement/auction.html
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:934255945d478025ecb4efce944bcc2b0db83b0c@twse-auction-calendar
-DTSTAMP:20070113T210747Z
-DTSTART;VALUE=DATE:20260615
-DTEND;VALUE=DATE:20260616
-SUMMARY:[TWSE競拍] 長興二(17172) 拆解日｜轉換價 76
-DESCRIPTION:事件：拆解日\n證券名稱：長興二\n證券代號：17
- 172\n發行市場：櫃檯買賣\n發行性質：無擔保轉換公司債\n
- 轉換價(元)：76（來源：競拍公告）\n拆解日說明：掛牌日
- 起算（掛牌日為第 1 個交易日）的第 6 個交易日\n拆解日
- ：2026/06/15\n競拍方式：美國標\n競拍數量(張)：17\,000\n最
- 低投標價格(元)：100\n最低每標單投標數量(張)：1\n最高投
- (得)標數量(張)：1\,700\n主辦券商：台新\n投標開始日：2026
- /05/22\n投標結束日：2026/05/26\n開標日期：2026/05/28\n撥券日
- 期：2026/06/08\n資料來源：https://www.twse.com.tw/zh/announcement/au
- ction.html
 URL:https://www.twse.com.tw/zh/announcement/auction.html
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
