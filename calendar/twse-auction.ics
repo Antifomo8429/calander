@@ -55450,19 +55450,18 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:471b74e42a03f54c58d4ba93cc13ea7789bb92da@twse-auction-calendar
-DTSTAMP:20441031T040147Z
+DTSTAMP:20090928T233943Z
 DTSTART;VALUE=DATE:20260525
 DTEND;VALUE=DATE:20260526
 SUMMARY:[TWSE競拍] 昇達科三(34913) 投標開始｜轉換價 1788
 DESCRIPTION:事件：投標開始\n證券名稱：昇達科三\n證券代
  號：34913\n發行市場：櫃檯買賣\n發行性質：無擔保轉換公
- 司債\n轉換價(元)：1788（來源：競拍公告）\n拆解日：2026/
- 06/16\n競拍方式：美國標\n競拍數量(張)：10\,200\n最低投標
- 價格(元)：102\n最低每標單投標數量(張)：1\n最高投(得)標
- 數量(張)：1\,020\n主辦券商：凱基\n投標開始日：2026/05/25\n
- 投標結束日：2026/05/27\n開標日期：2026/05/29\n撥券日期：202
- 6/06/09\n資料來源：https://www.twse.com.tw/zh/announcement/auction.htm
- l
+ 司債\n轉換價(元)：1788（來源：競拍公告）\n競拍方式：
+ 美國標\n競拍數量(張)：10\,200\n最低投標價格(元)：102\n最
+ 低每標單投標數量(張)：1\n最高投(得)標數量(張)：1\,020\n
+ 主辦券商：凱基\n投標開始日：2026/05/25\n投標結束日：2026
+ /05/27\n開標日期：2026/05/29\n撥券日期：2026/06/09\n資料來源
+ ：https://www.twse.com.tw/zh/announcement/auction.html
 URL:https://www.twse.com.tw/zh/announcement/auction.html
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -55557,19 +55556,18 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:d9767d5c853709981915b3d3da025d11efceb163@twse-auction-calendar
-DTSTAMP:20431022T160201Z
+DTSTAMP:20350507T051051Z
 DTSTART;VALUE=DATE:20260527
 DTEND;VALUE=DATE:20260528
 SUMMARY:[TWSE競拍] 昇達科三(34913) 投標截止｜轉換價 1788
 DESCRIPTION:事件：投標截止\n證券名稱：昇達科三\n證券代
  號：34913\n發行市場：櫃檯買賣\n發行性質：無擔保轉換公
- 司債\n轉換價(元)：1788（來源：競拍公告）\n拆解日：2026/
- 06/16\n競拍方式：美國標\n競拍數量(張)：10\,200\n最低投標
- 價格(元)：102\n最低每標單投標數量(張)：1\n最高投(得)標
- 數量(張)：1\,020\n主辦券商：凱基\n投標開始日：2026/05/25\n
- 投標結束日：2026/05/27\n開標日期：2026/05/29\n撥券日期：202
- 6/06/09\n資料來源：https://www.twse.com.tw/zh/announcement/auction.htm
- l
+ 司債\n轉換價(元)：1788（來源：競拍公告）\n競拍方式：
+ 美國標\n競拍數量(張)：10\,200\n最低投標價格(元)：102\n最
+ 低每標單投標數量(張)：1\n最高投(得)標數量(張)：1\,020\n
+ 主辦券商：凱基\n投標開始日：2026/05/25\n投標結束日：2026
+ /05/27\n開標日期：2026/05/29\n撥券日期：2026/06/09\n資料來源
+ ：https://www.twse.com.tw/zh/announcement/auction.html
 URL:https://www.twse.com.tw/zh/announcement/auction.html
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -55665,18 +55663,18 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:772e4c0c8defde7651c6e29d2ebd21f36728d9cf@twse-auction-calendar
-DTSTAMP:20290423T141411Z
+DTSTAMP:20390905T044651Z
 DTSTART;VALUE=DATE:20260529
 DTEND;VALUE=DATE:20260530
 SUMMARY:[TWSE競拍] 昇達科三(34913) 開標｜轉換價 1788
 DESCRIPTION:事件：開標\n證券名稱：昇達科三\n證券代號：34
  913\n發行市場：櫃檯買賣\n發行性質：無擔保轉換公司債\n
- 轉換價(元)：1788（來源：競拍公告）\n拆解日：2026/06/16\n
- 競拍方式：美國標\n競拍數量(張)：10\,200\n最低投標價格(
- 元)：102\n最低每標單投標數量(張)：1\n最高投(得)標數量(
- 張)：1\,020\n主辦券商：凱基\n投標開始日：2026/05/25\n投標
- 結束日：2026/05/27\n開標日期：2026/05/29\n撥券日期：2026/06/0
- 9\n資料來源：https://www.twse.com.tw/zh/announcement/auction.html
+ 轉換價(元)：1788（來源：競拍公告）\n競拍方式：美國標\
+ n競拍數量(張)：10\,200\n最低投標價格(元)：102\n最低每標
+ 單投標數量(張)：1\n最高投(得)標數量(張)：1\,020\n主辦券
+ 商：凱基\n投標開始日：2026/05/25\n投標結束日：2026/05/27\n
+ 開標日期：2026/05/29\n撥券日期：2026/06/09\n資料來源：https:
+ //www.twse.com.tw/zh/announcement/auction.html
 URL:https://www.twse.com.tw/zh/announcement/auction.html
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -55874,19 +55872,18 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:0fab8765523094ea5972da3846dbf6c0a0c2c6ef@twse-auction-calendar
-DTSTAMP:20080606T065930Z
+DTSTAMP:20281111T145449Z
 DTSTART;VALUE=DATE:20260609
 DTEND;VALUE=DATE:20260610
 SUMMARY:[TWSE競拍] 昇達科三(34913) 撥券/掛牌｜轉換價 1788
 DESCRIPTION:事件：撥券/掛牌\n證券名稱：昇達科三\n證券代
  號：34913\n發行市場：櫃檯買賣\n發行性質：無擔保轉換公
- 司債\n轉換價(元)：1788（來源：競拍公告）\n拆解日：2026/
- 06/16\n競拍方式：美國標\n競拍數量(張)：10\,200\n最低投標
- 價格(元)：102\n最低每標單投標數量(張)：1\n最高投(得)標
- 數量(張)：1\,020\n主辦券商：凱基\n投標開始日：2026/05/25\n
- 投標結束日：2026/05/27\n開標日期：2026/05/29\n撥券日期：202
- 6/06/09\n資料來源：https://www.twse.com.tw/zh/announcement/auction.htm
- l
+ 司債\n轉換價(元)：1788（來源：競拍公告）\n競拍方式：
+ 美國標\n競拍數量(張)：10\,200\n最低投標價格(元)：102\n最
+ 低每標單投標數量(張)：1\n最高投(得)標數量(張)：1\,020\n
+ 主辦券商：凱基\n投標開始日：2026/05/25\n投標結束日：2026
+ /05/27\n開標日期：2026/05/29\n撥券日期：2026/06/09\n資料來源
+ ：https://www.twse.com.tw/zh/announcement/auction.html
 URL:https://www.twse.com.tw/zh/announcement/auction.html
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -56099,26 +56096,6 @@ DESCRIPTION:事件：開標\n證券名稱：和迅\n證券代號：6986\n
  券商：台新\n投標開始日：2026/06/10\n投標結束日：2026/06/12
  \n開標日期：2026/06/16\n撥券日期：2026/06/26\n資料來源：http
  s://www.twse.com.tw/zh/announcement/auction.html
-URL:https://www.twse.com.tw/zh/announcement/auction.html
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:45c1cdba802c8f8afae2f2846a2186f73cb8dfa5@twse-auction-calendar
-DTSTAMP:20370209T001331Z
-DTSTART;VALUE=DATE:20260616
-DTEND;VALUE=DATE:20260617
-SUMMARY:[TWSE競拍] 昇達科三(34913) 拆解日｜轉換價 1788
-DESCRIPTION:事件：拆解日\n證券名稱：昇達科三\n證券代號
- ：34913\n發行市場：櫃檯買賣\n發行性質：無擔保轉換公司
- 債\n轉換價(元)：1788（來源：競拍公告）\n拆解日說明：
- 掛牌日起算（掛牌日為第 1 個交易日）的第 6 個交易日\n
- 拆解日：2026/06/16\n競拍方式：美國標\n競拍數量(張)：10\,2
- 00\n最低投標價格(元)：102\n最低每標單投標數量(張)：1\n
- 最高投(得)標數量(張)：1\,020\n主辦券商：凱基\n投標開始
- 日：2026/05/25\n投標結束日：2026/05/27\n開標日期：2026/05/29\n
- 撥券日期：2026/06/09\n資料來源：https://www.twse.com.tw/zh/announ
- cement/auction.html
 URL:https://www.twse.com.tw/zh/announcement/auction.html
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
