@@ -5903,5 +5903,18 @@
     "min_price": "",
     "conversion_price": null,
     "attempts": 5
+  },
+  {
+    "company": "燿華電子股份有限公司",
+    "source": "UnderwritingNotice",
+    "seq": "115470",
+    "underwriter": "臺銀綜合證券股份有限公司",
+    "issue_type": "無擔保轉換公司債",
+    "announce_date": "2026/12/02",
+    "bid_start": "",
+    "bid_end": "",
+    "min_price": "",
+    "conversion_price": null,
+    "attempts": 1
   }
 ]
