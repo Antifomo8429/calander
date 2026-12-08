@@ -55503,18 +55503,18 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:9de1b46927416a96e7dec73b32171615495812ac@twse-auction-calendar
-DTSTAMP:20480609T100706Z
+DTSTAMP:20410625T011854Z
 DTSTART;VALUE=DATE:20260526
 DTEND;VALUE=DATE:20260527
 SUMMARY:[TWSE競拍] 岳豐十(622010) 投標開始｜轉換價 33
 DESCRIPTION:事件：投標開始\n證券名稱：岳豐十\n證券代號
  ：622010\n發行市場：櫃檯買賣\n發行性質：有擔保轉換公
- 司債\n轉換價(元)：33（來源：競拍公告）\n拆解日：2026/06
- /17\n競拍方式：美國標\n競拍數量(張)：4\,250\n最低投標價
- 格(元)：102\n最低每標單投標數量(張)：1\n最高投(得)標數
- 量(張)：425\n主辦券商：凱基\n投標開始日：2026/05/26\n投標
- 結束日：2026/05/28\n開標日期：2026/06/01\n撥券日期：2026/06/1
- 0\n資料來源：https://www.twse.com.tw/zh/announcement/auction.html
+ 司債\n轉換價(元)：33（來源：競拍公告）\n競拍方式：美
+ 國標\n競拍數量(張)：4\,250\n最低投標價格(元)：102\n最低
+ 每標單投標數量(張)：1\n最高投(得)標數量(張)：425\n主辦
+ 券商：凱基\n投標開始日：2026/05/26\n投標結束日：2026/05/28
+ \n開標日期：2026/06/01\n撥券日期：2026/06/10\n資料來源：http
+ s://www.twse.com.tw/zh/announcement/auction.html
 URL:https://www.twse.com.tw/zh/announcement/auction.html
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -55591,18 +55591,18 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:8ad8c4306ff49bd2c9bcb6ea9500d17e1c31b3f5@twse-auction-calendar
-DTSTAMP:20120818T085019Z
+DTSTAMP:20470521T092811Z
 DTSTART;VALUE=DATE:20260528
 DTEND;VALUE=DATE:20260529
 SUMMARY:[TWSE競拍] 岳豐十(622010) 投標截止｜轉換價 33
 DESCRIPTION:事件：投標截止\n證券名稱：岳豐十\n證券代號
  ：622010\n發行市場：櫃檯買賣\n發行性質：有擔保轉換公
- 司債\n轉換價(元)：33（來源：競拍公告）\n拆解日：2026/06
- /17\n競拍方式：美國標\n競拍數量(張)：4\,250\n最低投標價
- 格(元)：102\n最低每標單投標數量(張)：1\n最高投(得)標數
- 量(張)：425\n主辦券商：凱基\n投標開始日：2026/05/26\n投標
- 結束日：2026/05/28\n開標日期：2026/06/01\n撥券日期：2026/06/1
- 0\n資料來源：https://www.twse.com.tw/zh/announcement/auction.html
+ 司債\n轉換價(元)：33（來源：競拍公告）\n競拍方式：美
+ 國標\n競拍數量(張)：4\,250\n最低投標價格(元)：102\n最低
+ 每標單投標數量(張)：1\n最高投(得)標數量(張)：425\n主辦
+ 券商：凱基\n投標開始日：2026/05/26\n投標結束日：2026/05/28
+ \n開標日期：2026/06/01\n撥券日期：2026/06/10\n資料來源：http
+ s://www.twse.com.tw/zh/announcement/auction.html
 URL:https://www.twse.com.tw/zh/announcement/auction.html
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -55698,18 +55698,18 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:5c6d94f5e5041152e9cae59ef89289539e7c896b@twse-auction-calendar
-DTSTAMP:20040409T132043Z
+DTSTAMP:20071201T233620Z
 DTSTART;VALUE=DATE:20260601
 DTEND;VALUE=DATE:20260602
 SUMMARY:[TWSE競拍] 岳豐十(622010) 開標｜轉換價 33
 DESCRIPTION:事件：開標\n證券名稱：岳豐十\n證券代號：62201
  0\n發行市場：櫃檯買賣\n發行性質：有擔保轉換公司債\n
- 轉換價(元)：33（來源：競拍公告）\n拆解日：2026/06/17\n競
- 拍方式：美國標\n競拍數量(張)：4\,250\n最低投標價格(元)
- ：102\n最低每標單投標數量(張)：1\n最高投(得)標數量(張)
- ：425\n主辦券商：凱基\n投標開始日：2026/05/26\n投標結束
- 日：2026/05/28\n開標日期：2026/06/01\n撥券日期：2026/06/10\n資
- 料來源：https://www.twse.com.tw/zh/announcement/auction.html
+ 轉換價(元)：33（來源：競拍公告）\n競拍方式：美國標\n
+ 競拍數量(張)：4\,250\n最低投標價格(元)：102\n最低每標單
+ 投標數量(張)：1\n最高投(得)標數量(張)：425\n主辦券商：
+ 凱基\n投標開始日：2026/05/26\n投標結束日：2026/05/28\n開標
+ 日期：2026/06/01\n撥券日期：2026/06/10\n資料來源：https://www.
+ twse.com.tw/zh/announcement/auction.html
 URL:https://www.twse.com.tw/zh/announcement/auction.html
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -55925,18 +55925,18 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ecf1a434f1a527e453e9a9512c72e9d4699e6413@twse-auction-calendar
-DTSTAMP:20290308T112551Z
+DTSTAMP:20280625T003558Z
 DTSTART;VALUE=DATE:20260610
 DTEND;VALUE=DATE:20260611
 SUMMARY:[TWSE競拍] 岳豐十(622010) 撥券/掛牌｜轉換價 33
 DESCRIPTION:事件：撥券/掛牌\n證券名稱：岳豐十\n證券代號
  ：622010\n發行市場：櫃檯買賣\n發行性質：有擔保轉換公
- 司債\n轉換價(元)：33（來源：競拍公告）\n拆解日：2026/06
- /17\n競拍方式：美國標\n競拍數量(張)：4\,250\n最低投標價
- 格(元)：102\n最低每標單投標數量(張)：1\n最高投(得)標數
- 量(張)：425\n主辦券商：凱基\n投標開始日：2026/05/26\n投標
- 結束日：2026/05/28\n開標日期：2026/06/01\n撥券日期：2026/06/1
- 0\n資料來源：https://www.twse.com.tw/zh/announcement/auction.html
+ 司債\n轉換價(元)：33（來源：競拍公告）\n競拍方式：美
+ 國標\n競拍數量(張)：4\,250\n最低投標價格(元)：102\n最低
+ 每標單投標數量(張)：1\n最高投(得)標數量(張)：425\n主辦
+ 券商：凱基\n投標開始日：2026/05/26\n投標結束日：2026/05/28
+ \n開標日期：2026/06/01\n撥券日期：2026/06/10\n資料來源：http
+ s://www.twse.com.tw/zh/announcement/auction.html
 URL:https://www.twse.com.tw/zh/announcement/auction.html
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -56167,26 +56167,6 @@ DESCRIPTION:事件：投標截止\n證券名稱：宜鼎二\n證券代號
  量(張)：2\,655\n主辦券商：凱基\n投標開始日：2026/06/15\n投
  標結束日：2026/06/17\n開標日期：2026/06/22\n撥券日期：2026/0
  7/01\n資料來源：https://www.twse.com.tw/zh/announcement/auction.html
-URL:https://www.twse.com.tw/zh/announcement/auction.html
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:d9dde68c004efe556bdb2df3b3e641f04a49d86e@twse-auction-calendar
-DTSTAMP:20460426T212205Z
-DTSTART;VALUE=DATE:20260617
-DTEND;VALUE=DATE:20260618
-SUMMARY:[TWSE競拍] 岳豐十(622010) 拆解日｜轉換價 33
-DESCRIPTION:事件：拆解日\n證券名稱：岳豐十\n證券代號：62
- 2010\n發行市場：櫃檯買賣\n發行性質：有擔保轉換公司債\
- n轉換價(元)：33（來源：競拍公告）\n拆解日說明：掛牌
- 日起算（掛牌日為第 1 個交易日）的第 6 個交易日\n拆解
- 日：2026/06/17\n競拍方式：美國標\n競拍數量(張)：4\,250\n最
- 低投標價格(元)：102\n最低每標單投標數量(張)：1\n最高投
- (得)標數量(張)：425\n主辦券商：凱基\n投標開始日：2026/05
- /26\n投標結束日：2026/05/28\n開標日期：2026/06/01\n撥券日期
- ：2026/06/10\n資料來源：https://www.twse.com.tw/zh/announcement/aucti
- on.html
 URL:https://www.twse.com.tw/zh/announcement/auction.html
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
