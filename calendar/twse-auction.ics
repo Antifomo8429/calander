@@ -62371,6 +62371,40 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:fd3cf805f2060861da37c1d64680498024c6470a@twse-auction-calendar
+DTSTAMP:20051118T211707Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:[TWSE競拍] 吉晟生(7762) 投標開始
+DESCRIPTION:事件：投標開始\n證券名稱：吉晟生\n證券代號
+ ：7762\n發行市場：櫃檯買賣\n發行性質：初上櫃\n競拍方
+ 式：美國標\n競拍數量(張)：5\,256\n最低投標價格(元)：28\n
+ 最低每標單投標數量(張)：1\n最高投(得)標數量(張)：657\n
+ 主辦券商：宏遠\n投標開始日：2026/12/11\n投標結束日：2026
+ /12/15\n開標日期：2026/12/17\n撥券日期：2026/12/29\n資料來源
+ ：https://www.twse.com.tw/zh/announcement/auction.html
+URL:https://www.twse.com.tw/zh/announcement/auction.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2aed84f3374b92b7fd939eb8bd01c0ac735fe901@twse-auction-calendar
+DTSTAMP:20100425T075729Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:[TWSE競拍] 普達系統(6599) 投標開始
+DESCRIPTION:事件：投標開始\n證券名稱：普達系統\n證券代
+ 號：6599\n發行市場：櫃檯買賣\n發行性質：初上櫃\n競拍
+ 方式：美國標\n競拍數量(張)：2\,380\n最低投標價格(元)：2
+ 0.9\n最低每標單投標數量(張)：1\n最高投(得)標數量(張)：2
+ 99\n主辦券商：凱基\n投標開始日：2026/12/11\n投標結束日：
+ 2026/12/15\n開標日期：2026/12/17\n撥券日期：2026/12/29\n資料來
+ 源：https://www.twse.com.tw/zh/announcement/auction.html
+URL:https://www.twse.com.tw/zh/announcement/auction.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:26619842187bc5c2f4351939b47a7571e28fa496@twse-auction-calendar
 DTSTAMP:20070422T230821Z
 DTSTART;VALUE=DATE:20261211
@@ -62383,6 +62417,125 @@ DESCRIPTION:事件：開標\n證券名稱：禾碩康-KY\n證券代號：78
  (張)：320\n主辦券商：凱基\n投標開始日：2026/12/07\n投標結
  束日：2026/12/09\n開標日期：2026/12/11\n撥券日期：2026/12/22\n
  資料來源：https://www.twse.com.tw/zh/announcement/auction.html
+URL:https://www.twse.com.tw/zh/announcement/auction.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6e04a542c08369eedc24c3831a29d074b2a00a72@twse-auction-calendar
+DTSTAMP:20371107T070719Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:[TWSE競拍] 科明(7881) 投標開始
+DESCRIPTION:事件：投標開始\n證券名稱：科明\n證券代號：78
+ 81\n發行市場：櫃檯買賣\n發行性質：初上櫃\n競拍方式：
+ 美國標\n競拍數量(張)：1\,818\n最低投標價格(元)：38.46\n最
+ 低每標單投標數量(張)：1\n最高投(得)標數量(張)：237\n主
+ 辦券商：元大\n投標開始日：2026/12/11\n投標結束日：2026/12
+ /15\n開標日期：2026/12/17\n撥券日期：2026/12/29\n資料來源：h
+ ttps://www.twse.com.tw/zh/announcement/auction.html
+URL:https://www.twse.com.tw/zh/announcement/auction.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b02bbbc8250aead0f97707bf02be00f2f79a6d50@twse-auction-calendar
+DTSTAMP:20061215T135832Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:[TWSE競拍] 吉晟生(7762) 投標截止
+DESCRIPTION:事件：投標截止\n證券名稱：吉晟生\n證券代號
+ ：7762\n發行市場：櫃檯買賣\n發行性質：初上櫃\n競拍方
+ 式：美國標\n競拍數量(張)：5\,256\n最低投標價格(元)：28\n
+ 最低每標單投標數量(張)：1\n最高投(得)標數量(張)：657\n
+ 主辦券商：宏遠\n投標開始日：2026/12/11\n投標結束日：2026
+ /12/15\n開標日期：2026/12/17\n撥券日期：2026/12/29\n資料來源
+ ：https://www.twse.com.tw/zh/announcement/auction.html
+URL:https://www.twse.com.tw/zh/announcement/auction.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c7c1b3f2ea891c422fe2b30c94158a0614bb6404@twse-auction-calendar
+DTSTAMP:20210427T213911Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:[TWSE競拍] 普達系統(6599) 投標截止
+DESCRIPTION:事件：投標截止\n證券名稱：普達系統\n證券代
+ 號：6599\n發行市場：櫃檯買賣\n發行性質：初上櫃\n競拍
+ 方式：美國標\n競拍數量(張)：2\,380\n最低投標價格(元)：2
+ 0.9\n最低每標單投標數量(張)：1\n最高投(得)標數量(張)：2
+ 99\n主辦券商：凱基\n投標開始日：2026/12/11\n投標結束日：
+ 2026/12/15\n開標日期：2026/12/17\n撥券日期：2026/12/29\n資料來
+ 源：https://www.twse.com.tw/zh/announcement/auction.html
+URL:https://www.twse.com.tw/zh/announcement/auction.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8e2c5d55314f4d43791ac8dc2be69376289463c8@twse-auction-calendar
+DTSTAMP:20491128T235922Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:[TWSE競拍] 科明(7881) 投標截止
+DESCRIPTION:事件：投標截止\n證券名稱：科明\n證券代號：78
+ 81\n發行市場：櫃檯買賣\n發行性質：初上櫃\n競拍方式：
+ 美國標\n競拍數量(張)：1\,818\n最低投標價格(元)：38.46\n最
+ 低每標單投標數量(張)：1\n最高投(得)標數量(張)：237\n主
+ 辦券商：元大\n投標開始日：2026/12/11\n投標結束日：2026/12
+ /15\n開標日期：2026/12/17\n撥券日期：2026/12/29\n資料來源：h
+ ttps://www.twse.com.tw/zh/announcement/auction.html
+URL:https://www.twse.com.tw/zh/announcement/auction.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c6e93e305aefe3928e94a42cdc308763c7e524d6@twse-auction-calendar
+DTSTAMP:20090729T102545Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:[TWSE競拍] 吉晟生(7762) 開標
+DESCRIPTION:事件：開標\n證券名稱：吉晟生\n證券代號：7762\
+ n發行市場：櫃檯買賣\n發行性質：初上櫃\n競拍方式：美
+ 國標\n競拍數量(張)：5\,256\n最低投標價格(元)：28\n最低每
+ 標單投標數量(張)：1\n最高投(得)標數量(張)：657\n主辦券
+ 商：宏遠\n投標開始日：2026/12/11\n投標結束日：2026/12/15\n
+ 開標日期：2026/12/17\n撥券日期：2026/12/29\n資料來源：https:
+ //www.twse.com.tw/zh/announcement/auction.html
+URL:https://www.twse.com.tw/zh/announcement/auction.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:60a919326010ba46f0ca9251d751ee2271cd2f73@twse-auction-calendar
+DTSTAMP:20170715T175253Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:[TWSE競拍] 普達系統(6599) 開標
+DESCRIPTION:事件：開標\n證券名稱：普達系統\n證券代號：65
+ 99\n發行市場：櫃檯買賣\n發行性質：初上櫃\n競拍方式：
+ 美國標\n競拍數量(張)：2\,380\n最低投標價格(元)：20.9\n最
+ 低每標單投標數量(張)：1\n最高投(得)標數量(張)：299\n主
+ 辦券商：凱基\n投標開始日：2026/12/11\n投標結束日：2026/12
+ /15\n開標日期：2026/12/17\n撥券日期：2026/12/29\n資料來源：h
+ ttps://www.twse.com.tw/zh/announcement/auction.html
+URL:https://www.twse.com.tw/zh/announcement/auction.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:61fda2e3a1a4a282abc750127251cc775e1f195a@twse-auction-calendar
+DTSTAMP:20291231T201731Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:[TWSE競拍] 科明(7881) 開標
+DESCRIPTION:事件：開標\n證券名稱：科明\n證券代號：7881\n
+ 發行市場：櫃檯買賣\n發行性質：初上櫃\n競拍方式：美
+ 國標\n競拍數量(張)：1\,818\n最低投標價格(元)：38.46\n最低
+ 每標單投標數量(張)：1\n最高投(得)標數量(張)：237\n主辦
+ 券商：元大\n投標開始日：2026/12/11\n投標結束日：2026/12/15
+ \n開標日期：2026/12/17\n撥券日期：2026/12/29\n資料來源：http
+ s://www.twse.com.tw/zh/announcement/auction.html
 URL:https://www.twse.com.tw/zh/announcement/auction.html
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -62520,6 +62673,57 @@ DESCRIPTION:事件：撥券/掛牌\n證券名稱：禾碩康-KY\n證券代
  n投標結束日：2026/12/09\n開標日期：2026/12/11\n撥券日期：20
  26/12/22\n資料來源：https://www.twse.com.tw/zh/announcement/auction.ht
  ml
+URL:https://www.twse.com.tw/zh/announcement/auction.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:17c2481ee1f9a62f15894fc6d4f4834769b55bc9@twse-auction-calendar
+DTSTAMP:20030924T213338Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:[TWSE競拍] 吉晟生(7762) 撥券/掛牌
+DESCRIPTION:事件：撥券/掛牌\n證券名稱：吉晟生\n證券代號
+ ：7762\n發行市場：櫃檯買賣\n發行性質：初上櫃\n競拍方
+ 式：美國標\n競拍數量(張)：5\,256\n最低投標價格(元)：28\n
+ 最低每標單投標數量(張)：1\n最高投(得)標數量(張)：657\n
+ 主辦券商：宏遠\n投標開始日：2026/12/11\n投標結束日：2026
+ /12/15\n開標日期：2026/12/17\n撥券日期：2026/12/29\n資料來源
+ ：https://www.twse.com.tw/zh/announcement/auction.html
+URL:https://www.twse.com.tw/zh/announcement/auction.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:563e9db237124cfaa677ca6b96ef941d67b16465@twse-auction-calendar
+DTSTAMP:20051001T190527Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:[TWSE競拍] 普達系統(6599) 撥券/掛牌
+DESCRIPTION:事件：撥券/掛牌\n證券名稱：普達系統\n證券代
+ 號：6599\n發行市場：櫃檯買賣\n發行性質：初上櫃\n競拍
+ 方式：美國標\n競拍數量(張)：2\,380\n最低投標價格(元)：2
+ 0.9\n最低每標單投標數量(張)：1\n最高投(得)標數量(張)：2
+ 99\n主辦券商：凱基\n投標開始日：2026/12/11\n投標結束日：
+ 2026/12/15\n開標日期：2026/12/17\n撥券日期：2026/12/29\n資料來
+ 源：https://www.twse.com.tw/zh/announcement/auction.html
+URL:https://www.twse.com.tw/zh/announcement/auction.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fe236f5b12902ea2848dc5be5728f2f69a9c83cf@twse-auction-calendar
+DTSTAMP:20030214T093342Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:[TWSE競拍] 科明(7881) 撥券/掛牌
+DESCRIPTION:事件：撥券/掛牌\n證券名稱：科明\n證券代號：7
+ 881\n發行市場：櫃檯買賣\n發行性質：初上櫃\n競拍方式：
+ 美國標\n競拍數量(張)：1\,818\n最低投標價格(元)：38.46\n最
+ 低每標單投標數量(張)：1\n最高投(得)標數量(張)：237\n主
+ 辦券商：元大\n投標開始日：2026/12/11\n投標結束日：2026/12
+ /15\n開標日期：2026/12/17\n撥券日期：2026/12/29\n資料來源：h
+ ttps://www.twse.com.tw/zh/announcement/auction.html
 URL:https://www.twse.com.tw/zh/announcement/auction.html
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
