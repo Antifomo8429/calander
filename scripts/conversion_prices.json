@@ -5916,5 +5916,20 @@
     "min_price": "",
     "conversion_price": null,
     "attempts": 5
+  },
+  {
+    "company": "大綜電腦系統股份有限公司",
+    "source": "UnderwritingNotice",
+    "seq": "115481",
+    "underwriter": "富邦綜合證券股份有限公司",
+    "issue_type": "無擔保轉換公司債",
+    "announce_date": "2026/12/07",
+    "bid_start": "",
+    "bid_end": "",
+    "min_price": "",
+    "conversion_price": "310",
+    "base_price": null,
+    "premium_rate": null,
+    "attempts": 0
   }
 ]
