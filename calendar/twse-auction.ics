@@ -62596,6 +62596,23 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:2f0555f15ce2e3e8e0eb260b4a1d0243a2a4015b@twse-auction-calendar
+DTSTAMP:20231026T102434Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:[TWSE競拍] 饗賓(7883) 投標開始
+DESCRIPTION:事件：投標開始\n證券名稱：饗賓\n證券代號：78
+ 83\n發行市場：集中交易市場\n發行性質：初上市\n競拍方
+ 式：美國標\n競拍數量(張)：4\,256\n最低投標價格(元)：150\
+ n最低每標單投標數量(張)：1\n最高投(得)標數量(張)：558\n
+ 主辦券商：元大\n投標開始日：2026/12/17\n投標結束日：2026
+ /12/21\n開標日期：2026/12/23\n撥券日期：2027/01/05\n資料來源
+ ：https://www.twse.com.tw/zh/announcement/auction.html
+URL:https://www.twse.com.tw/zh/announcement/auction.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:2bacc2820d4032015931ec9e8e347d0f00fe8e60@twse-auction-calendar
 DTSTAMP:20480418T025748Z
 DTSTART;VALUE=DATE:20261218
@@ -62717,6 +62734,23 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:6be3497e80f065a57e335d1ba11479703338b529@twse-auction-calendar
+DTSTAMP:20190417T203018Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:[TWSE競拍] 饗賓(7883) 投標截止
+DESCRIPTION:事件：投標截止\n證券名稱：饗賓\n證券代號：78
+ 83\n發行市場：集中交易市場\n發行性質：初上市\n競拍方
+ 式：美國標\n競拍數量(張)：4\,256\n最低投標價格(元)：150\
+ n最低每標單投標數量(張)：1\n最高投(得)標數量(張)：558\n
+ 主辦券商：元大\n投標開始日：2026/12/17\n投標結束日：2026
+ /12/21\n開標日期：2026/12/23\n撥券日期：2027/01/05\n資料來源
+ ：https://www.twse.com.tw/zh/announcement/auction.html
+URL:https://www.twse.com.tw/zh/announcement/auction.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:aa77d1e4aa4c8f578413cb48e8030dbdb5719d8a@twse-auction-calendar
 DTSTAMP:20281004T021819Z
 DTSTART;VALUE=DATE:20261222
@@ -62730,6 +62764,23 @@ DESCRIPTION:事件：撥券/掛牌\n證券名稱：禾碩康-KY\n證券代
  n投標結束日：2026/12/09\n開標日期：2026/12/11\n撥券日期：20
  26/12/22\n資料來源：https://www.twse.com.tw/zh/announcement/auction.ht
  ml
+URL:https://www.twse.com.tw/zh/announcement/auction.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7bf387e2a3d012d8df5231edf6591ca141ae21b3@twse-auction-calendar
+DTSTAMP:20450625T142042Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:[TWSE競拍] 饗賓(7883) 開標
+DESCRIPTION:事件：開標\n證券名稱：饗賓\n證券代號：7883\n
+ 發行市場：集中交易市場\n發行性質：初上市\n競拍方式
+ ：美國標\n競拍數量(張)：4\,256\n最低投標價格(元)：150\n
+ 最低每標單投標數量(張)：1\n最高投(得)標數量(張)：558\n
+ 主辦券商：元大\n投標開始日：2026/12/17\n投標結束日：2026
+ /12/21\n開標日期：2026/12/23\n撥券日期：2027/01/05\n資料來源
+ ：https://www.twse.com.tw/zh/announcement/auction.html
 URL:https://www.twse.com.tw/zh/announcement/auction.html
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -62800,6 +62851,23 @@ DESCRIPTION:事件：撥券/掛牌\n證券名稱：旭然三\n證券代號
  /12/15\n投標結束日：2026/12/17\n開標日期：2026/12/21\n撥券日
  期：2026/12/31\n資料來源：https://www.twse.com.tw/zh/announcement/au
  ction.html
+URL:https://www.twse.com.tw/zh/announcement/auction.html
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4420013b93789bff63d0e808fb99f1d02c5c27b1@twse-auction-calendar
+DTSTAMP:20400720T020255Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:[TWSE競拍] 饗賓(7883) 撥券/掛牌
+DESCRIPTION:事件：撥券/掛牌\n證券名稱：饗賓\n證券代號：7
+ 883\n發行市場：集中交易市場\n發行性質：初上市\n競拍方
+ 式：美國標\n競拍數量(張)：4\,256\n最低投標價格(元)：150\
+ n最低每標單投標數量(張)：1\n最高投(得)標數量(張)：558\n
+ 主辦券商：元大\n投標開始日：2026/12/17\n投標結束日：2026
+ /12/21\n開標日期：2026/12/23\n撥券日期：2027/01/05\n資料來源
+ ：https://www.twse.com.tw/zh/announcement/auction.html
 URL:https://www.twse.com.tw/zh/announcement/auction.html
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
