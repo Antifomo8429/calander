@@ -5942,7 +5942,9 @@
     "bid_start": "2026/12/15",
     "bid_end": "2026/12/17",
     "min_price": "101.00",
-    "conversion_price": null,
-    "attempts": 1
+    "conversion_price": "105.81",
+    "attempts": 0,
+    "base_price": "97.12",
+    "premium_rate": 108.95
   }
 ]

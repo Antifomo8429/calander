@@ -62457,19 +62457,18 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bb413759d1b4dd7edb0c9ec797ff1284a5fd4af2@twse-auction-calendar
-DTSTAMP:20061108T132156Z
+DTSTAMP:20050516T143356Z
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
-SUMMARY:[TWSE競拍] 旭然三(45563) 投標開始
+SUMMARY:[TWSE競拍] 旭然三(45563) 投標開始｜轉換價 105.81
 DESCRIPTION:事件：投標開始\n證券名稱：旭然三\n證券代號
  ：45563\n發行市場：櫃檯買賣\n發行性質：有擔保轉換公司
- 債\n轉換價(元)：尚未取得（承銷商公會公告未上架）\n拆
- 解日：2027/01/08\n競拍方式：美國標\n競拍數量(張)：1\,750\n
- 最低投標價格(元)：101\n最低每標單投標數量(張)：1\n最高
- 投(得)標數量(張)：175\n主辦券商：統一\n投標開始日：2026
- /12/15\n投標結束日：2026/12/17\n開標日期：2026/12/21\n撥券日
- 期：2026/12/31\n資料來源：https://www.twse.com.tw/zh/announcement/au
- ction.html
+ 債\n轉換價(元)：105.81（來源：競拍公告）\n拆解日：2027/0
+ 1/08\n競拍方式：美國標\n競拍數量(張)：1\,750\n最低投標價
+ 格(元)：101\n最低每標單投標數量(張)：1\n最高投(得)標數
+ 量(張)：175\n主辦券商：統一\n投標開始日：2026/12/15\n投標
+ 結束日：2026/12/17\n開標日期：2026/12/21\n撥券日期：2026/12/3
+ 1\n資料來源：https://www.twse.com.tw/zh/announcement/auction.html
 URL:https://www.twse.com.tw/zh/announcement/auction.html
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -62527,19 +62526,18 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:f309fdc688e2890a58e914a3739bc1b4a6039e08@twse-auction-calendar
-DTSTAMP:20210916T165053Z
+DTSTAMP:20130901T191616Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
-SUMMARY:[TWSE競拍] 旭然三(45563) 投標截止
+SUMMARY:[TWSE競拍] 旭然三(45563) 投標截止｜轉換價 105.81
 DESCRIPTION:事件：投標截止\n證券名稱：旭然三\n證券代號
  ：45563\n發行市場：櫃檯買賣\n發行性質：有擔保轉換公司
- 債\n轉換價(元)：尚未取得（承銷商公會公告未上架）\n拆
- 解日：2027/01/08\n競拍方式：美國標\n競拍數量(張)：1\,750\n
- 最低投標價格(元)：101\n最低每標單投標數量(張)：1\n最高
- 投(得)標數量(張)：175\n主辦券商：統一\n投標開始日：2026
- /12/15\n投標結束日：2026/12/17\n開標日期：2026/12/21\n撥券日
- 期：2026/12/31\n資料來源：https://www.twse.com.tw/zh/announcement/au
- ction.html
+ 債\n轉換價(元)：105.81（來源：競拍公告）\n拆解日：2027/0
+ 1/08\n競拍方式：美國標\n競拍數量(張)：1\,750\n最低投標價
+ 格(元)：101\n最低每標單投標數量(張)：1\n最高投(得)標數
+ 量(張)：175\n主辦券商：統一\n投標開始日：2026/12/15\n投標
+ 結束日：2026/12/17\n開標日期：2026/12/21\n撥券日期：2026/12/3
+ 1\n資料來源：https://www.twse.com.tw/zh/announcement/auction.html
 URL:https://www.twse.com.tw/zh/announcement/auction.html
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -62716,19 +62714,18 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:03ee1dd043a142204860fbef64ed7bef8f69ea50@twse-auction-calendar
-DTSTAMP:20420716T121057Z
+DTSTAMP:20170102T155726Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
-SUMMARY:[TWSE競拍] 旭然三(45563) 開標
+SUMMARY:[TWSE競拍] 旭然三(45563) 開標｜轉換價 105.81
 DESCRIPTION:事件：開標\n證券名稱：旭然三\n證券代號：45563
  \n發行市場：櫃檯買賣\n發行性質：有擔保轉換公司債\n轉
- 換價(元)：尚未取得（承銷商公會公告未上架）\n拆解日
- ：2027/01/08\n競拍方式：美國標\n競拍數量(張)：1\,750\n最低
- 投標價格(元)：101\n最低每標單投標數量(張)：1\n最高投(
- 得)標數量(張)：175\n主辦券商：統一\n投標開始日：2026/12/
- 15\n投標結束日：2026/12/17\n開標日期：2026/12/21\n撥券日期
- ：2026/12/31\n資料來源：https://www.twse.com.tw/zh/announcement/aucti
- on.html
+ 換價(元)：105.81（來源：競拍公告）\n拆解日：2027/01/08\n
+ 競拍方式：美國標\n競拍數量(張)：1\,750\n最低投標價格(
+ 元)：101\n最低每標單投標數量(張)：1\n最高投(得)標數量(
+ 張)：175\n主辦券商：統一\n投標開始日：2026/12/15\n投標結
+ 束日：2026/12/17\n開標日期：2026/12/21\n撥券日期：2026/12/31\n
+ 資料來源：https://www.twse.com.tw/zh/announcement/auction.html
 URL:https://www.twse.com.tw/zh/announcement/auction.html
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -62838,19 +62835,18 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:221a2ad1d223757978c8b47451175bbde9793886@twse-auction-calendar
-DTSTAMP:20370501T011555Z
+DTSTAMP:20170219T040814Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-SUMMARY:[TWSE競拍] 旭然三(45563) 撥券/掛牌
+SUMMARY:[TWSE競拍] 旭然三(45563) 撥券/掛牌｜轉換價 105.81
 DESCRIPTION:事件：撥券/掛牌\n證券名稱：旭然三\n證券代號
  ：45563\n發行市場：櫃檯買賣\n發行性質：有擔保轉換公司
- 債\n轉換價(元)：尚未取得（承銷商公會公告未上架）\n拆
- 解日：2027/01/08\n競拍方式：美國標\n競拍數量(張)：1\,750\n
- 最低投標價格(元)：101\n最低每標單投標數量(張)：1\n最高
- 投(得)標數量(張)：175\n主辦券商：統一\n投標開始日：2026
- /12/15\n投標結束日：2026/12/17\n開標日期：2026/12/21\n撥券日
- 期：2026/12/31\n資料來源：https://www.twse.com.tw/zh/announcement/au
- ction.html
+ 債\n轉換價(元)：105.81（來源：競拍公告）\n拆解日：2027/0
+ 1/08\n競拍方式：美國標\n競拍數量(張)：1\,750\n最低投標價
+ 格(元)：101\n最低每標單投標數量(張)：1\n最高投(得)標數
+ 量(張)：175\n主辦券商：統一\n投標開始日：2026/12/15\n投標
+ 結束日：2026/12/17\n開標日期：2026/12/21\n撥券日期：2026/12/3
+ 1\n資料來源：https://www.twse.com.tw/zh/announcement/auction.html
 URL:https://www.twse.com.tw/zh/announcement/auction.html
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -62874,20 +62870,20 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ee59a711218cfe993d333e30c2be7bc69a64c583@twse-auction-calendar
-DTSTAMP:20130127T104458Z
+DTSTAMP:20210713T105001Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
-SUMMARY:[TWSE競拍] 旭然三(45563) 拆解日
+SUMMARY:[TWSE競拍] 旭然三(45563) 拆解日｜轉換價 105.81
 DESCRIPTION:事件：拆解日\n證券名稱：旭然三\n證券代號：45
  563\n發行市場：櫃檯買賣\n發行性質：有擔保轉換公司債\n
- 轉換價(元)：尚未取得（承銷商公會公告未上架）\n拆解
- 日說明：掛牌日起算（掛牌日為第 1 個交易日）的第 6 個
- 交易日\n拆解日：2027/01/08\n競拍方式：美國標\n競拍數量(
- 張)：1\,750\n最低投標價格(元)：101\n最低每標單投標數量(
- 張)：1\n最高投(得)標數量(張)：175\n主辦券商：統一\n投標
- 開始日：2026/12/15\n投標結束日：2026/12/17\n開標日期：2026/1
- 2/21\n撥券日期：2026/12/31\n資料來源：https://www.twse.com.tw/zh/
- announcement/auction.html
+ 轉換價(元)：105.81（來源：競拍公告）\n拆解日說明：掛
+ 牌日起算（掛牌日為第 1 個交易日）的第 6 個交易日\n拆
+ 解日：2027/01/08\n競拍方式：美國標\n競拍數量(張)：1\,750\n
+ 最低投標價格(元)：101\n最低每標單投標數量(張)：1\n最高
+ 投(得)標數量(張)：175\n主辦券商：統一\n投標開始日：2026
+ /12/15\n投標結束日：2026/12/17\n開標日期：2026/12/21\n撥券日
+ 期：2026/12/31\n資料來源：https://www.twse.com.tw/zh/announcement/au
+ ction.html
 URL:https://www.twse.com.tw/zh/announcement/auction.html
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
