@@ -55750,18 +55750,18 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:95c364e5d4715651d9d86bd662906f816f5fe49a@twse-auction-calendar
-DTSTAMP:20070121T194630Z
+DTSTAMP:20000618T082620Z
 DTSTART;VALUE=DATE:20260603
 DTEND;VALUE=DATE:20260604
 SUMMARY:[TWSE競拍] 英濟三(32943) 投標開始｜轉換價 41.8
 DESCRIPTION:事件：投標開始\n證券名稱：英濟三\n證券代號
  ：32943\n發行市場：櫃檯買賣\n發行性質：有擔保轉換公司
- 債\n轉換價(元)：41.8（來源：競拍公告）\n拆解日：2026/06/
- 26\n競拍方式：美國標\n競拍數量(張)：2\,550\n最低投標價
- 格(元)：100\n最低每標單投標數量(張)：1\n最高投(得)標數
- 量(張)：255\n主辦券商：台新\n投標開始日：2026/06/03\n投標
- 結束日：2026/06/05\n開標日期：2026/06/09\n撥券日期：2026/06/1
- 8\n資料來源：https://www.twse.com.tw/zh/announcement/auction.html
+ 債\n轉換價(元)：41.8（來源：競拍公告）\n競拍方式：美
+ 國標\n競拍數量(張)：2\,550\n最低投標價格(元)：100\n最低
+ 每標單投標數量(張)：1\n最高投(得)標數量(張)：255\n主辦
+ 券商：台新\n投標開始日：2026/06/03\n投標結束日：2026/06/05
+ \n開標日期：2026/06/09\n撥券日期：2026/06/18\n資料來源：http
+ s://www.twse.com.tw/zh/announcement/auction.html
 URL:https://www.twse.com.tw/zh/announcement/auction.html
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -55819,18 +55819,18 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:6ae48c299c1e479b343c722b29015e178bf3c000@twse-auction-calendar
-DTSTAMP:20370624T124418Z
+DTSTAMP:20270810T155010Z
 DTSTART;VALUE=DATE:20260605
 DTEND;VALUE=DATE:20260606
 SUMMARY:[TWSE競拍] 英濟三(32943) 投標截止｜轉換價 41.8
 DESCRIPTION:事件：投標截止\n證券名稱：英濟三\n證券代號
  ：32943\n發行市場：櫃檯買賣\n發行性質：有擔保轉換公司
- 債\n轉換價(元)：41.8（來源：競拍公告）\n拆解日：2026/06/
- 26\n競拍方式：美國標\n競拍數量(張)：2\,550\n最低投標價
- 格(元)：100\n最低每標單投標數量(張)：1\n最高投(得)標數
- 量(張)：255\n主辦券商：台新\n投標開始日：2026/06/03\n投標
- 結束日：2026/06/05\n開標日期：2026/06/09\n撥券日期：2026/06/1
- 8\n資料來源：https://www.twse.com.tw/zh/announcement/auction.html
+ 債\n轉換價(元)：41.8（來源：競拍公告）\n競拍方式：美
+ 國標\n競拍數量(張)：2\,550\n最低投標價格(元)：100\n最低
+ 每標單投標數量(張)：1\n最高投(得)標數量(張)：255\n主辦
+ 券商：台新\n投標開始日：2026/06/03\n投標結束日：2026/06/05
+ \n開標日期：2026/06/09\n撥券日期：2026/06/18\n資料來源：http
+ s://www.twse.com.tw/zh/announcement/auction.html
 URL:https://www.twse.com.tw/zh/announcement/auction.html
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -55890,18 +55890,18 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:edd461605e8292a9e72f8b88deaee7bd410b26c1@twse-auction-calendar
-DTSTAMP:20060816T085509Z
+DTSTAMP:20190610T011840Z
 DTSTART;VALUE=DATE:20260609
 DTEND;VALUE=DATE:20260610
 SUMMARY:[TWSE競拍] 英濟三(32943) 開標｜轉換價 41.8
 DESCRIPTION:事件：開標\n證券名稱：英濟三\n證券代號：32943
  \n發行市場：櫃檯買賣\n發行性質：有擔保轉換公司債\n轉
- 換價(元)：41.8（來源：競拍公告）\n拆解日：2026/06/26\n競
- 拍方式：美國標\n競拍數量(張)：2\,550\n最低投標價格(元)
- ：100\n最低每標單投標數量(張)：1\n最高投(得)標數量(張)
- ：255\n主辦券商：台新\n投標開始日：2026/06/03\n投標結束
- 日：2026/06/05\n開標日期：2026/06/09\n撥券日期：2026/06/18\n資
- 料來源：https://www.twse.com.tw/zh/announcement/auction.html
+ 換價(元)：41.8（來源：競拍公告）\n競拍方式：美國標\n
+ 競拍數量(張)：2\,550\n最低投標價格(元)：100\n最低每標單
+ 投標數量(張)：1\n最高投(得)標數量(張)：255\n主辦券商：
+ 台新\n投標開始日：2026/06/03\n投標結束日：2026/06/05\n開標
+ 日期：2026/06/09\n撥券日期：2026/06/18\n資料來源：https://www.
+ twse.com.tw/zh/announcement/auction.html
 URL:https://www.twse.com.tw/zh/announcement/auction.html
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -56226,18 +56226,18 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:d1d283fa3a0369180b3af9bd75bfc80067a6fbf4@twse-auction-calendar
-DTSTAMP:20021208T074157Z
+DTSTAMP:20470719T175917Z
 DTSTART;VALUE=DATE:20260618
 DTEND;VALUE=DATE:20260619
 SUMMARY:[TWSE競拍] 英濟三(32943) 撥券/掛牌｜轉換價 41.8
 DESCRIPTION:事件：撥券/掛牌\n證券名稱：英濟三\n證券代號
  ：32943\n發行市場：櫃檯買賣\n發行性質：有擔保轉換公司
- 債\n轉換價(元)：41.8（來源：競拍公告）\n拆解日：2026/06/
- 26\n競拍方式：美國標\n競拍數量(張)：2\,550\n最低投標價
- 格(元)：100\n最低每標單投標數量(張)：1\n最高投(得)標數
- 量(張)：255\n主辦券商：台新\n投標開始日：2026/06/03\n投標
- 結束日：2026/06/05\n開標日期：2026/06/09\n撥券日期：2026/06/1
- 8\n資料來源：https://www.twse.com.tw/zh/announcement/auction.html
+ 債\n轉換價(元)：41.8（來源：競拍公告）\n競拍方式：美
+ 國標\n競拍數量(張)：2\,550\n最低投標價格(元)：100\n最低
+ 每標單投標數量(張)：1\n最高投(得)標數量(張)：255\n主辦
+ 券商：台新\n投標開始日：2026/06/03\n投標結束日：2026/06/05
+ \n開標日期：2026/06/09\n撥券日期：2026/06/18\n資料來源：http
+ s://www.twse.com.tw/zh/announcement/auction.html
 URL:https://www.twse.com.tw/zh/announcement/auction.html
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -56326,26 +56326,6 @@ DESCRIPTION:事件：撥券/掛牌\n證券名稱：海昌生技\n證券代
  458\n主辦券商：永豐金\n投標開始日：2026/06/10\n投標結束
  日：2026/06/12\n開標日期：2026/06/16\n撥券日期：2026/06/26\n資
  料來源：https://www.twse.com.tw/zh/announcement/auction.html
-URL:https://www.twse.com.tw/zh/announcement/auction.html
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:9e6a2746e11d905bbeebd5e3c467904b9d44613f@twse-auction-calendar
-DTSTAMP:20451211T191329Z
-DTSTART;VALUE=DATE:20260626
-DTEND;VALUE=DATE:20260627
-SUMMARY:[TWSE競拍] 英濟三(32943) 拆解日｜轉換價 41.8
-DESCRIPTION:事件：拆解日\n證券名稱：英濟三\n證券代號：32
- 943\n發行市場：櫃檯買賣\n發行性質：有擔保轉換公司債\n
- 轉換價(元)：41.8（來源：競拍公告）\n拆解日說明：掛牌
- 日起算（掛牌日為第 1 個交易日）的第 6 個交易日\n拆解
- 日：2026/06/26\n競拍方式：美國標\n競拍數量(張)：2\,550\n最
- 低投標價格(元)：100\n最低每標單投標數量(張)：1\n最高投
- (得)標數量(張)：255\n主辦券商：台新\n投標開始日：2026/06
- /03\n投標結束日：2026/06/05\n開標日期：2026/06/09\n撥券日期
- ：2026/06/18\n資料來源：https://www.twse.com.tw/zh/announcement/aucti
- on.html
 URL:https://www.twse.com.tw/zh/announcement/auction.html
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
