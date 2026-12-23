@@ -5946,5 +5946,20 @@
     "attempts": 0,
     "base_price": "97.12",
     "premium_rate": 108.95
+  },
+  {
+    "company": "旭然國際股份有限公司",
+    "source": "UnderwritingNotice",
+    "seq": "115491",
+    "underwriter": "統一綜合證券股份有限公司",
+    "issue_type": "有擔保轉換公司債",
+    "announce_date": "2026/12/17",
+    "bid_start": "",
+    "bid_end": "",
+    "min_price": "",
+    "conversion_price": "105.81",
+    "base_price": null,
+    "premium_rate": 108.95,
+    "attempts": 0
   }
 ]
