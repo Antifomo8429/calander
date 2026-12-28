@@ -55960,19 +55960,18 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ee4ae12fba86ea43722c8c0e639edf4310f98dc2@twse-auction-calendar
-DTSTAMP:20120916T215527Z
+DTSTAMP:20110317T225706Z
 DTSTART;VALUE=DATE:20260612
 DTEND;VALUE=DATE:20260613
 SUMMARY:[TWSE競拍] 佐登四KY(41904) 投標開始｜轉換價 26.6
 DESCRIPTION:事件：投標開始\n證券名稱：佐登四KY\n證券代號
  ：41904\n發行市場：櫃檯買賣\n發行性質：有擔保轉換公司
- 債\n轉換價(元)：26.6（來源：競拍公告）\n拆解日：2026/07/
- 07\n競拍方式：美國標\n競拍數量(張)：4\,750\n最低投標價
- 格(元)：100\n最低每標單投標數量(張)：1\n最高投(得)標數
- 量(張)：475\n主辦券商：華南永昌\n投標開始日：2026/06/12\n
- 投標結束日：2026/06/16\n開標日期：2026/06/18\n撥券日期：202
- 6/06/30\n資料來源：https://www.twse.com.tw/zh/announcement/auction.htm
- l
+ 債\n轉換價(元)：26.6（來源：競拍公告）\n競拍方式：美
+ 國標\n競拍數量(張)：4\,750\n最低投標價格(元)：100\n最低
+ 每標單投標數量(張)：1\n最高投(得)標數量(張)：475\n主辦
+ 券商：華南永昌\n投標開始日：2026/06/12\n投標結束日：2026
+ /06/16\n開標日期：2026/06/18\n撥券日期：2026/06/30\n資料來源
+ ：https://www.twse.com.tw/zh/announcement/auction.html
 URL:https://www.twse.com.tw/zh/announcement/auction.html
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -55996,18 +55995,18 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2abdb204c7b481cc6178d9b0c3d149ba7db70ba1@twse-auction-calendar
-DTSTAMP:20290609T140601Z
+DTSTAMP:20220606T225211Z
 DTSTART;VALUE=DATE:20260612
 DTEND;VALUE=DATE:20260613
 SUMMARY:[TWSE競拍] 正基三(65463) 投標開始｜轉換價 81.5
 DESCRIPTION:事件：投標開始\n證券名稱：正基三\n證券代號
  ：65463\n發行市場：櫃檯買賣\n發行性質：無擔保轉換公司
- 債\n轉換價(元)：81.5（來源：競拍公告）\n拆解日：2026/07/
- 07\n競拍方式：美國標\n競拍數量(張)：1\,760\n最低投標價
- 格(元)：105\n最低每標單投標數量(張)：1\n最高投(得)標數
- 量(張)：176\n主辦券商：凱基\n投標開始日：2026/06/12\n投標
- 結束日：2026/06/16\n開標日期：2026/06/18\n撥券日期：2026/06/3
- 0\n資料來源：https://www.twse.com.tw/zh/announcement/auction.html
+ 債\n轉換價(元)：81.5（來源：競拍公告）\n競拍方式：美
+ 國標\n競拍數量(張)：1\,760\n最低投標價格(元)：105\n最低
+ 每標單投標數量(張)：1\n最高投(得)標數量(張)：176\n主辦
+ 券商：凱基\n投標開始日：2026/06/12\n投標結束日：2026/06/16
+ \n開標日期：2026/06/18\n撥券日期：2026/06/30\n資料來源：http
+ s://www.twse.com.tw/zh/announcement/auction.html
 URL:https://www.twse.com.tw/zh/announcement/auction.html
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -56066,19 +56065,18 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:965297bdeb8c72ba6f38e19680f25892816681ce@twse-auction-calendar
-DTSTAMP:20170124T200858Z
+DTSTAMP:20171029T093817Z
 DTSTART;VALUE=DATE:20260616
 DTEND;VALUE=DATE:20260617
 SUMMARY:[TWSE競拍] 佐登四KY(41904) 投標截止｜轉換價 26.6
 DESCRIPTION:事件：投標截止\n證券名稱：佐登四KY\n證券代號
  ：41904\n發行市場：櫃檯買賣\n發行性質：有擔保轉換公司
- 債\n轉換價(元)：26.6（來源：競拍公告）\n拆解日：2026/07/
- 07\n競拍方式：美國標\n競拍數量(張)：4\,750\n最低投標價
- 格(元)：100\n最低每標單投標數量(張)：1\n最高投(得)標數
- 量(張)：475\n主辦券商：華南永昌\n投標開始日：2026/06/12\n
- 投標結束日：2026/06/16\n開標日期：2026/06/18\n撥券日期：202
- 6/06/30\n資料來源：https://www.twse.com.tw/zh/announcement/auction.htm
- l
+ 債\n轉換價(元)：26.6（來源：競拍公告）\n競拍方式：美
+ 國標\n競拍數量(張)：4\,750\n最低投標價格(元)：100\n最低
+ 每標單投標數量(張)：1\n最高投(得)標數量(張)：475\n主辦
+ 券商：華南永昌\n投標開始日：2026/06/12\n投標結束日：2026
+ /06/16\n開標日期：2026/06/18\n撥券日期：2026/06/30\n資料來源
+ ：https://www.twse.com.tw/zh/announcement/auction.html
 URL:https://www.twse.com.tw/zh/announcement/auction.html
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -56102,18 +56100,18 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:78a10c2efc9d4c4e916acab4f753d7da522f0572@twse-auction-calendar
-DTSTAMP:20481008T085048Z
+DTSTAMP:20320902T075907Z
 DTSTART;VALUE=DATE:20260616
 DTEND;VALUE=DATE:20260617
 SUMMARY:[TWSE競拍] 正基三(65463) 投標截止｜轉換價 81.5
 DESCRIPTION:事件：投標截止\n證券名稱：正基三\n證券代號
  ：65463\n發行市場：櫃檯買賣\n發行性質：無擔保轉換公司
- 債\n轉換價(元)：81.5（來源：競拍公告）\n拆解日：2026/07/
- 07\n競拍方式：美國標\n競拍數量(張)：1\,760\n最低投標價
- 格(元)：105\n最低每標單投標數量(張)：1\n最高投(得)標數
- 量(張)：176\n主辦券商：凱基\n投標開始日：2026/06/12\n投標
- 結束日：2026/06/16\n開標日期：2026/06/18\n撥券日期：2026/06/3
- 0\n資料來源：https://www.twse.com.tw/zh/announcement/auction.html
+ 債\n轉換價(元)：81.5（來源：競拍公告）\n競拍方式：美
+ 國標\n競拍數量(張)：1\,760\n最低投標價格(元)：105\n最低
+ 每標單投標數量(張)：1\n最高投(得)標數量(張)：176\n主辦
+ 券商：凱基\n投標開始日：2026/06/12\n投標結束日：2026/06/16
+ \n開標日期：2026/06/18\n撥券日期：2026/06/30\n資料來源：http
+ s://www.twse.com.tw/zh/announcement/auction.html
 URL:https://www.twse.com.tw/zh/announcement/auction.html
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -56190,36 +56188,36 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cf58d55ef88647d9eba887e2bb81ae9bb06c2f13@twse-auction-calendar
-DTSTAMP:20400121T160430Z
+DTSTAMP:20170701T101018Z
 DTSTART;VALUE=DATE:20260618
 DTEND;VALUE=DATE:20260619
 SUMMARY:[TWSE競拍] 佐登四KY(41904) 開標｜轉換價 26.6
 DESCRIPTION:事件：開標\n證券名稱：佐登四KY\n證券代號：419
  04\n發行市場：櫃檯買賣\n發行性質：有擔保轉換公司債\n
- 轉換價(元)：26.6（來源：競拍公告）\n拆解日：2026/07/07\n
- 競拍方式：美國標\n競拍數量(張)：4\,750\n最低投標價格(
- 元)：100\n最低每標單投標數量(張)：1\n最高投(得)標數量(
- 張)：475\n主辦券商：華南永昌\n投標開始日：2026/06/12\n投
- 標結束日：2026/06/16\n開標日期：2026/06/18\n撥券日期：2026/0
- 6/30\n資料來源：https://www.twse.com.tw/zh/announcement/auction.html
+ 轉換價(元)：26.6（來源：競拍公告）\n競拍方式：美國標\
+ n競拍數量(張)：4\,750\n最低投標價格(元)：100\n最低每標單
+ 投標數量(張)：1\n最高投(得)標數量(張)：475\n主辦券商：
+ 華南永昌\n投標開始日：2026/06/12\n投標結束日：2026/06/16\n
+ 開標日期：2026/06/18\n撥券日期：2026/06/30\n資料來源：https:
+ //www.twse.com.tw/zh/announcement/auction.html
 URL:https://www.twse.com.tw/zh/announcement/auction.html
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:137d6282c8a764cf17f4bb1523c58f39311a6172@twse-auction-calendar
-DTSTAMP:20100711T235349Z
+DTSTAMP:20370227T032710Z
 DTSTART;VALUE=DATE:20260618
 DTEND;VALUE=DATE:20260619
 SUMMARY:[TWSE競拍] 正基三(65463) 開標｜轉換價 81.5
 DESCRIPTION:事件：開標\n證券名稱：正基三\n證券代號：65463
  \n發行市場：櫃檯買賣\n發行性質：無擔保轉換公司債\n轉
- 換價(元)：81.5（來源：競拍公告）\n拆解日：2026/07/07\n競
- 拍方式：美國標\n競拍數量(張)：1\,760\n最低投標價格(元)
- ：105\n最低每標單投標數量(張)：1\n最高投(得)標數量(張)
- ：176\n主辦券商：凱基\n投標開始日：2026/06/12\n投標結束
- 日：2026/06/16\n開標日期：2026/06/18\n撥券日期：2026/06/30\n資
- 料來源：https://www.twse.com.tw/zh/announcement/auction.html
+ 換價(元)：81.5（來源：競拍公告）\n競拍方式：美國標\n
+ 競拍數量(張)：1\,760\n最低投標價格(元)：105\n最低每標單
+ 投標數量(張)：1\n最高投(得)標數量(張)：176\n主辦券商：
+ 凱基\n投標開始日：2026/06/12\n投標結束日：2026/06/16\n開標
+ 日期：2026/06/18\n撥券日期：2026/06/30\n資料來源：https://www.
+ twse.com.tw/zh/announcement/auction.html
 URL:https://www.twse.com.tw/zh/announcement/auction.html
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -56350,37 +56348,36 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:1eeab927f3b0bda51c7b6b9666f1836fc667218c@twse-auction-calendar
-DTSTAMP:20281017T100238Z
+DTSTAMP:20440227T161700Z
 DTSTART;VALUE=DATE:20260630
 DTEND;VALUE=DATE:20260701
 SUMMARY:[TWSE競拍] 佐登四KY(41904) 撥券/掛牌｜轉換價 26.6
 DESCRIPTION:事件：撥券/掛牌\n證券名稱：佐登四KY\n證券代
  號：41904\n發行市場：櫃檯買賣\n發行性質：有擔保轉換公
- 司債\n轉換價(元)：26.6（來源：競拍公告）\n拆解日：2026/
- 07/07\n競拍方式：美國標\n競拍數量(張)：4\,750\n最低投標
- 價格(元)：100\n最低每標單投標數量(張)：1\n最高投(得)標
- 數量(張)：475\n主辦券商：華南永昌\n投標開始日：2026/06/1
- 2\n投標結束日：2026/06/16\n開標日期：2026/06/18\n撥券日期：
- 2026/06/30\n資料來源：https://www.twse.com.tw/zh/announcement/auction.
- html
+ 司債\n轉換價(元)：26.6（來源：競拍公告）\n競拍方式：
+ 美國標\n競拍數量(張)：4\,750\n最低投標價格(元)：100\n最
+ 低每標單投標數量(張)：1\n最高投(得)標數量(張)：475\n主
+ 辦券商：華南永昌\n投標開始日：2026/06/12\n投標結束日：2
+ 026/06/16\n開標日期：2026/06/18\n撥券日期：2026/06/30\n資料來
+ 源：https://www.twse.com.tw/zh/announcement/auction.html
 URL:https://www.twse.com.tw/zh/announcement/auction.html
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:3b16aec2aa737ff28210ad72f6521efe107a65ab@twse-auction-calendar
-DTSTAMP:20380720T085717Z
+DTSTAMP:20380611T160550Z
 DTSTART;VALUE=DATE:20260630
 DTEND;VALUE=DATE:20260701
 SUMMARY:[TWSE競拍] 正基三(65463) 撥券/掛牌｜轉換價 81.5
 DESCRIPTION:事件：撥券/掛牌\n證券名稱：正基三\n證券代號
  ：65463\n發行市場：櫃檯買賣\n發行性質：無擔保轉換公司
- 債\n轉換價(元)：81.5（來源：競拍公告）\n拆解日：2026/07/
- 07\n競拍方式：美國標\n競拍數量(張)：1\,760\n最低投標價
- 格(元)：105\n最低每標單投標數量(張)：1\n最高投(得)標數
- 量(張)：176\n主辦券商：凱基\n投標開始日：2026/06/12\n投標
- 結束日：2026/06/16\n開標日期：2026/06/18\n撥券日期：2026/06/3
- 0\n資料來源：https://www.twse.com.tw/zh/announcement/auction.html
+ 債\n轉換價(元)：81.5（來源：競拍公告）\n競拍方式：美
+ 國標\n競拍數量(張)：1\,760\n最低投標價格(元)：105\n最低
+ 每標單投標數量(張)：1\n最高投(得)標數量(張)：176\n主辦
+ 券商：凱基\n投標開始日：2026/06/12\n投標結束日：2026/06/16
+ \n開標日期：2026/06/18\n撥券日期：2026/06/30\n資料來源：http
+ s://www.twse.com.tw/zh/announcement/auction.html
 URL:https://www.twse.com.tw/zh/announcement/auction.html
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -56563,26 +56560,6 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:f7d95ec8380cd28376f22331696e31de308037bf@twse-auction-calendar
-DTSTAMP:20040525T204022Z
-DTSTART;VALUE=DATE:20260707
-DTEND;VALUE=DATE:20260708
-SUMMARY:[TWSE競拍] 佐登四KY(41904) 拆解日｜轉換價 26.6
-DESCRIPTION:事件：拆解日\n證券名稱：佐登四KY\n證券代號：
- 41904\n發行市場：櫃檯買賣\n發行性質：有擔保轉換公司債
- \n轉換價(元)：26.6（來源：競拍公告）\n拆解日說明：掛
- 牌日起算（掛牌日為第 1 個交易日）的第 6 個交易日\n拆
- 解日：2026/07/07\n競拍方式：美國標\n競拍數量(張)：4\,750\n
- 最低投標價格(元)：100\n最低每標單投標數量(張)：1\n最高
- 投(得)標數量(張)：475\n主辦券商：華南永昌\n投標開始日
- ：2026/06/12\n投標結束日：2026/06/16\n開標日期：2026/06/18\n撥
- 券日期：2026/06/30\n資料來源：https://www.twse.com.tw/zh/announcem
- ent/auction.html
-URL:https://www.twse.com.tw/zh/announcement/auction.html
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:e2ca15a6d5de98bc23c58d16d67ecd3a33efef8d@twse-auction-calendar
 DTSTAMP:20410724T235632Z
 DTSTART;VALUE=DATE:20260707
@@ -56595,26 +56572,6 @@ DESCRIPTION:事件：投標開始\n證券名稱：台鎔科技\n證券代
  張)：1\,071\n主辦券商：永豐金\n投標開始日：2026/07/07\n投
  標結束日：2026/07/09\n開標日期：2026/07/14\n撥券日期：2026/0
  7/23\n資料來源：https://www.twse.com.tw/zh/announcement/auction.html
-URL:https://www.twse.com.tw/zh/announcement/auction.html
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:b351ce68fea5ae608f3d60017273378edef11f5b@twse-auction-calendar
-DTSTAMP:20401224T061510Z
-DTSTART;VALUE=DATE:20260707
-DTEND;VALUE=DATE:20260708
-SUMMARY:[TWSE競拍] 正基三(65463) 拆解日｜轉換價 81.5
-DESCRIPTION:事件：拆解日\n證券名稱：正基三\n證券代號：65
- 463\n發行市場：櫃檯買賣\n發行性質：無擔保轉換公司債\n
- 轉換價(元)：81.5（來源：競拍公告）\n拆解日說明：掛牌
- 日起算（掛牌日為第 1 個交易日）的第 6 個交易日\n拆解
- 日：2026/07/07\n競拍方式：美國標\n競拍數量(張)：1\,760\n最
- 低投標價格(元)：105\n最低每標單投標數量(張)：1\n最高投
- (得)標數量(張)：176\n主辦券商：凱基\n投標開始日：2026/06
- /12\n投標結束日：2026/06/16\n開標日期：2026/06/18\n撥券日期
- ：2026/06/30\n資料來源：https://www.twse.com.tw/zh/announcement/aucti
- on.html
 URL:https://www.twse.com.tw/zh/announcement/auction.html
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
