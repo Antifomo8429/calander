@@ -56030,18 +56030,18 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:e9c9bdae283b169556c511ef8f4134f7ed0c9817@twse-auction-calendar
-DTSTAMP:20221107T233710Z
+DTSTAMP:20130328T141340Z
 DTSTART;VALUE=DATE:20260615
 DTEND;VALUE=DATE:20260616
 SUMMARY:[TWSE競拍] 宜鼎二(52892) 投標開始｜轉換價 2180
 DESCRIPTION:事件：投標開始\n證券名稱：宜鼎二\n證券代號
  ：52892\n發行市場：櫃檯買賣\n發行性質：無擔保轉換公司
- 債\n轉換價(元)：2180（來源：競拍公告）\n拆解日：2026/07/
- 08\n競拍方式：美國標\n競拍數量(張)：26\,555\n最低投標價
- 格(元)：102\n最低每標單投標數量(張)：1\n最高投(得)標數
- 量(張)：2\,655\n主辦券商：凱基\n投標開始日：2026/06/15\n投
- 標結束日：2026/06/17\n開標日期：2026/06/22\n撥券日期：2026/0
- 7/01\n資料來源：https://www.twse.com.tw/zh/announcement/auction.html
+ 債\n轉換價(元)：2180（來源：競拍公告）\n競拍方式：美
+ 國標\n競拍數量(張)：26\,555\n最低投標價格(元)：102\n最低
+ 每標單投標數量(張)：1\n最高投(得)標數量(張)：2\,655\n主
+ 辦券商：凱基\n投標開始日：2026/06/15\n投標結束日：2026/06
+ /17\n開標日期：2026/06/22\n撥券日期：2026/07/01\n資料來源：h
+ ttps://www.twse.com.tw/zh/announcement/auction.html
 URL:https://www.twse.com.tw/zh/announcement/auction.html
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -56153,18 +56153,18 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:7dd0d195d23208d7896c4c07b36315d48c349680@twse-auction-calendar
-DTSTAMP:20390818T211141Z
+DTSTAMP:20330425T212521Z
 DTSTART;VALUE=DATE:20260617
 DTEND;VALUE=DATE:20260618
 SUMMARY:[TWSE競拍] 宜鼎二(52892) 投標截止｜轉換價 2180
 DESCRIPTION:事件：投標截止\n證券名稱：宜鼎二\n證券代號
  ：52892\n發行市場：櫃檯買賣\n發行性質：無擔保轉換公司
- 債\n轉換價(元)：2180（來源：競拍公告）\n拆解日：2026/07/
- 08\n競拍方式：美國標\n競拍數量(張)：26\,555\n最低投標價
- 格(元)：102\n最低每標單投標數量(張)：1\n最高投(得)標數
- 量(張)：2\,655\n主辦券商：凱基\n投標開始日：2026/06/15\n投
- 標結束日：2026/06/17\n開標日期：2026/06/22\n撥券日期：2026/0
- 7/01\n資料來源：https://www.twse.com.tw/zh/announcement/auction.html
+ 債\n轉換價(元)：2180（來源：競拍公告）\n競拍方式：美
+ 國標\n競拍數量(張)：26\,555\n最低投標價格(元)：102\n最低
+ 每標單投標數量(張)：1\n最高投(得)標數量(張)：2\,655\n主
+ 辦券商：凱基\n投標開始日：2026/06/15\n投標結束日：2026/06
+ /17\n開標日期：2026/06/22\n撥券日期：2026/07/01\n資料來源：h
+ ttps://www.twse.com.tw/zh/announcement/auction.html
 URL:https://www.twse.com.tw/zh/announcement/auction.html
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -56260,18 +56260,18 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:0c012c79a8d3ead0949ea5bc700fb1685f10c853@twse-auction-calendar
-DTSTAMP:20210504T072200Z
+DTSTAMP:20130910T222620Z
 DTSTART;VALUE=DATE:20260622
 DTEND;VALUE=DATE:20260623
 SUMMARY:[TWSE競拍] 宜鼎二(52892) 開標｜轉換價 2180
 DESCRIPTION:事件：開標\n證券名稱：宜鼎二\n證券代號：52892
  \n發行市場：櫃檯買賣\n發行性質：無擔保轉換公司債\n轉
- 換價(元)：2180（來源：競拍公告）\n拆解日：2026/07/08\n競
- 拍方式：美國標\n競拍數量(張)：26\,555\n最低投標價格(元)
- ：102\n最低每標單投標數量(張)：1\n最高投(得)標數量(張)
- ：2\,655\n主辦券商：凱基\n投標開始日：2026/06/15\n投標結
- 束日：2026/06/17\n開標日期：2026/06/22\n撥券日期：2026/07/01\n
- 資料來源：https://www.twse.com.tw/zh/announcement/auction.html
+ 換價(元)：2180（來源：競拍公告）\n競拍方式：美國標\n
+ 競拍數量(張)：26\,555\n最低投標價格(元)：102\n最低每標單
+ 投標數量(張)：1\n最高投(得)標數量(張)：2\,655\n主辦券商
+ ：凱基\n投標開始日：2026/06/15\n投標結束日：2026/06/17\n開
+ 標日期：2026/06/22\n撥券日期：2026/07/01\n資料來源：https://w
+ ww.twse.com.tw/zh/announcement/auction.html
 URL:https://www.twse.com.tw/zh/announcement/auction.html
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -56401,18 +56401,18 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:2fde98fa0cf0020f7e99bfb0701193d5bfa41687@twse-auction-calendar
-DTSTAMP:20280630T124233Z
+DTSTAMP:20250330T142154Z
 DTSTART;VALUE=DATE:20260701
 DTEND;VALUE=DATE:20260702
 SUMMARY:[TWSE競拍] 宜鼎二(52892) 撥券/掛牌｜轉換價 2180
 DESCRIPTION:事件：撥券/掛牌\n證券名稱：宜鼎二\n證券代號
  ：52892\n發行市場：櫃檯買賣\n發行性質：無擔保轉換公司
- 債\n轉換價(元)：2180（來源：競拍公告）\n拆解日：2026/07/
- 08\n競拍方式：美國標\n競拍數量(張)：26\,555\n最低投標價
- 格(元)：102\n最低每標單投標數量(張)：1\n最高投(得)標數
- 量(張)：2\,655\n主辦券商：凱基\n投標開始日：2026/06/15\n投
- 標結束日：2026/06/17\n開標日期：2026/06/22\n撥券日期：2026/0
- 7/01\n資料來源：https://www.twse.com.tw/zh/announcement/auction.html
+ 債\n轉換價(元)：2180（來源：競拍公告）\n競拍方式：美
+ 國標\n競拍數量(張)：26\,555\n最低投標價格(元)：102\n最低
+ 每標單投標數量(張)：1\n最高投(得)標數量(張)：2\,655\n主
+ 辦券商：凱基\n投標開始日：2026/06/15\n投標結束日：2026/06
+ /17\n開標日期：2026/06/22\n撥券日期：2026/07/01\n資料來源：h
+ ttps://www.twse.com.tw/zh/announcement/auction.html
 URL:https://www.twse.com.tw/zh/announcement/auction.html
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -56590,26 +56590,6 @@ DESCRIPTION:事件：投標截止\n證券名稱：安國一\n證券代號
  量(張)：340\n主辦券商：福邦\n投標開始日：2026/07/06\n投標
  結束日：2026/07/08\n開標日期：2026/07/13\n撥券日期：2026/07/2
  2\n資料來源：https://www.twse.com.tw/zh/announcement/auction.html
-URL:https://www.twse.com.tw/zh/announcement/auction.html
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:531a710ca31be5c07877f625f638fe3971847b89@twse-auction-calendar
-DTSTAMP:20240404T110817Z
-DTSTART;VALUE=DATE:20260708
-DTEND;VALUE=DATE:20260709
-SUMMARY:[TWSE競拍] 宜鼎二(52892) 拆解日｜轉換價 2180
-DESCRIPTION:事件：拆解日\n證券名稱：宜鼎二\n證券代號：52
- 892\n發行市場：櫃檯買賣\n發行性質：無擔保轉換公司債\n
- 轉換價(元)：2180（來源：競拍公告）\n拆解日說明：掛牌
- 日起算（掛牌日為第 1 個交易日）的第 6 個交易日\n拆解
- 日：2026/07/08\n競拍方式：美國標\n競拍數量(張)：26\,555\n
- 最低投標價格(元)：102\n最低每標單投標數量(張)：1\n最高
- 投(得)標數量(張)：2\,655\n主辦券商：凱基\n投標開始日：2
- 026/06/15\n投標結束日：2026/06/17\n開標日期：2026/06/22\n撥券
- 日期：2026/07/01\n資料來源：https://www.twse.com.tw/zh/announcement
- /auction.html
 URL:https://www.twse.com.tw/zh/announcement/auction.html
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
